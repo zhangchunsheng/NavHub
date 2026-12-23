@@ -104,14 +104,14 @@ $options[] = array(
             'id' => 'login_color_l',
             'type' => 'color_picker',
             'title' => '登录背景色-左',
-            'default'   => '#7d00a0',
+            'default'   => '#152137',
 			'dependency' => array( 'login_beautify', '==', true )
         ),
         array(
             'id' => 'login_color_r',
             'type' => 'color_picker',
             'title' => '登录背景色-右',
-            'default'   => '#c11b8d',
+            'default'   => '#3563d9',
 			'dependency' => array( 'login_beautify', '==', true )
         ),
     ),
