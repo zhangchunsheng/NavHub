@@ -18,15 +18,23 @@ include( 'templates/header-nav.php' );
 
 <?php include( 'templates/header-banner.php' ); ?>
  
-<?php get_template_part( 'templates/bulletin' ); ?>
+<section class="home-hero" aria-labelledby="home-title">
+    <div class="hero-copy">
+        <h1 id="home-title"><?php bloginfo('name'); ?></h1>
+        <?php if (get_bloginfo('description')) : ?>
+            <p><?php bloginfo('description'); ?></p>
+        <?php endif; ?>
+    </div>
+    <div class="hero-search">
+        <?php if (io_get_option('is_search')) : ?>
+            <?php include('search-tool.php'); ?>
+        <?php else : ?>
+            <div class="no-search"></div>
+        <?php endif; ?>
+    </div>
+</section>
 
-<?php
-if(io_get_option('is_search')){include('search-tool.php'); }
-else{?>
-<div class="no-search"></div>
-<?php
-}
-?>
+<?php get_template_part( 'templates/bulletin' ); ?>
 
 <div class="sites-list" style="margin-bottom: 8.5rem;">
 <?php if(!wp_is_mobile() && io_get_option('ad_home_s')) echo '<div class="row"><div class="ad ad-home col-md-6">' . stripslashes( io_get_option('ad_home') ) . '</div><div class="ad ad-home col-md-6 visible-md-block visible-lg-block">' . stripslashes( io_get_option('ad_home') ) . '</div></div>'; ?>        

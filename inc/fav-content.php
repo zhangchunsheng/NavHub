@@ -11,20 +11,23 @@
  * @Description: 
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
-function fav_con($mid, $visible) { ?>
-        <h4 class="text-gray" style="display: inline-block;"><i class="icon-io-tag" style="margin-right: 27px;" id="term-<?php echo $mid->term_id; ?>"></i><?php echo $mid->name; ?></h4>
-        <?php 
+function fav_con($mid, $visible) {
+      $site_n           = io_get_option('site_n');
+      $category_count   = $mid->category_count;
+      $count            = $site_n;
+      if($site_n == 0)  $count = min(get_option('posts_per_page'),$category_count);
+      ?>
+      <div class="section-heading">
+        <h4 class="text-gray"><i class="icon-io-tag" style="margin-right: 27px;" id="term-<?php echo $mid->term_id; ?>"></i><?php echo $mid->name; ?></h4>
+        <?php if($visible != 2 && $site_n >= 0 && $count < $category_count):
+          $link = esc_url( get_term_link( $mid, 'res_category' ) );
+          echo "<a class='btn-move' href='$link'>more+</a>";
+        endif; ?>
+      </div>
+      <?php
         if($visible == 2){
             echo '<div class="login-notice">'.__('此分类需登陆后查看','i_theme').'</div>';
             return;
-        }
-        $site_n           = io_get_option('site_n');
-        $category_count   = $mid->category_count;
-        $count            = $site_n;
-        if($site_n == 0)  $count = min(get_option('posts_per_page'),$category_count);
-        if($site_n >= 0 && $count < $category_count){
-          $link = esc_url( get_term_link( $mid, 'res_category' ) );
-          echo "<a class='btn-move' href='$link'>more+</a>";
         }
         ?>
         <div class="row">

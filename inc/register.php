@@ -50,4 +50,13 @@ function theme_load_scripts() {
 	)); 
 }
 add_action('wp_enqueue_scripts', 'theme_load_scripts');
+
+/**
+ * Load the admin skin after WordPress and Codestar styles.
+ */
+function navhub_admin_assets() {
+	$theme_version = wp_get_theme()->get('Version');
+	wp_enqueue_style( 'navhub-admin', THEME_URL . '/css/admin.css', array(), $theme_version, 'all' );
+}
+add_action( 'admin_enqueue_scripts', 'navhub_admin_assets', 100 );
  

@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <?php else : ?>
 <title><?php wp_title( '|', true, 'right' ); bloginfo('name'); ?></title>
 <?php endif; ?>
-<meta name="theme-color" content="#2C2E2F" />
+<meta name="theme-color" content="<?php echo io_get_option('theme_mode') === 'black' ? '#0c1422' : '#152137'; ?>" />
 <meta name="keywords" content="<?php echo io_get_option('seo_home_keywords') ?>">
 <meta name="description" content="<?php echo io_get_option('seo_home_desc') ?>">
 <meta property="og:type" content="article">
