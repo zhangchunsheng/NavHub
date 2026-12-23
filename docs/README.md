@@ -18,4 +18,5 @@ head中的代码被转义了&#60;script async src=&#34;https://pagead2.googlesyn
 后台管理Avatar photo为什么是http而不是https
 https://nav.luomor.com/sites/4.html/样式和首页不一致
 wp navhub seed是否支持多站点
+wp navhub seed --url=https://nav.luomor.com
 ```

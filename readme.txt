@@ -49,6 +49,28 @@ NavHub 是一个 WordPress 网址导航主题。首页和网址详情页使用 V
 
 --update 会修改已有 sites 内容，执行前请备份数据库，不要在含有人工编辑内容的站点上盲目执行。启用主题不会自动导入或覆盖内容。
 
+多站点使用
+----------
+seed 支持多站点，但按单个博客执行。命令只写入当前选中的博客，不会自动同步整个站点网络。各站点的网址、分类和元数据彼此独立，data/ai-tools.json 则作为只读数据源共享。
+
+导入主站点：
+
+    wp navhub seed --url=https://example.com/
+
+导入指定子站点：
+
+    wp navhub seed --url=https://example.com/subsite/
+
+--url 是 WP-CLI 的全局参数，请填写目标站点的完整首页地址。主题需要在目标站点启用，或已在整个网络启用。
+
+如需逐站导入，可以遍历站点列表：
+
+    for url in $(wp site list --field=url); do
+        wp navhub seed --url="$url"
+    done
+
+该循环会在每个站点创建一套独立内容，不会覆盖已有内容。不要在循环中直接使用 --update，除非已确认每个站点都允许覆盖匹配内容。目前没有单独的 --network 一次性同步选项。
+
 共享数据文件：
 
     data/ai-tools.json

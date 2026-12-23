@@ -28,6 +28,10 @@ class NavHub_Seed_Command {
      *
      *     wp navhub seed
      *     wp navhub seed --update
+     *     wp navhub seed --url=https://example.com/subsite/
+     *
+     * On multisite, WP-CLI's global --url parameter selects the target blog.
+     * Each blog is seeded independently; no network-wide changes are made.
      *
      * @param array $args       Positional arguments.
      * @param array $assoc_args Associative arguments.
