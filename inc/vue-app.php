@@ -75,6 +75,7 @@ function navhub_enqueue_vue_app() {
     }
 
     wp_enqueue_script( 'navhub-vue-app', get_theme_file_uri( '/assets/dist/' . $entry['file'] ), array(), $version, true );
+    wp_script_add_data( 'navhub-vue-app', 'type', 'module' );
     if ( is_singular( 'sites' ) && comments_open() && get_option( 'thread_comments' ) ) {
         wp_enqueue_script( 'comment-reply' );
     }
@@ -93,13 +94,13 @@ function navhub_vue_script_type( $tag, $handle ) {
         return $tag;
     }
 
-    if ( false === strpos( $tag, 'type=' ) ) {
-        return str_replace( '<script ', '<script type="module" ', $tag );
+    if ( preg_match( '/\stype=([\"\'])(.*?)\1/i', $tag ) ) {
+        return preg_replace( '/\stype=([\"\'])(.*?)\1/i', ' type=$1module$1', $tag, 1 );
     }
 
-    return preg_replace( '/type=([\"\'])text\/javascript\1/', 'type=$1module$1', $tag );
+    return str_replace( '<script ', '<script type="module" ', $tag );
 }
-add_filter( 'script_loader_tag', 'navhub_vue_script_type', 10, 2 );
+add_filter( 'script_loader_tag', 'navhub_vue_script_type', PHP_INT_MAX, 2 );
 
 /**
  * Locate the public contribution page without assuming a fixed permalink.

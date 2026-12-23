@@ -19,4 +19,6 @@ head中的代码被转义了&#60;script async src=&#34;https://pagead2.googlesyn
 https://nav.luomor.com/sites/4.html/样式和首页不一致
 wp navhub seed是否支持多站点
 wp navhub seed --url=https://nav.luomor.com
+https://nav.luomor.com/
+Uncaught SyntaxError: Cannot use 'import.meta' outside a module (at app.CWE-tLn1.js?ver=1798047848:2:33711)
 ```
