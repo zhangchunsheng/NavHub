@@ -21,4 +21,9 @@ wp navhub seed是否支持多站点
 wp navhub seed --url=https://nav.luomor.com
 https://nav.luomor.com/
 Uncaught SyntaxError: Cannot use 'import.meta' outside a module (at app.CWE-tLn1.js?ver=1798047848:2:33711)
+https://nav.luomor.com/sites/71.html/
+右侧广告输出的是文本
+<a href="https://www.luomor.com/wordpress-version-navhub/" target="_blank"><img src="https://nav.luomor.com/wp-content/themes/NavHub-2026.06.04/screenshot.png" alt="广告也精彩" /></a>
+https://t3.gstatic.cn/faviconV2?client=SOCIAL&#038;type=FAVICON&#038;fallback_opts=TYPE,SIZE,URL&#038;size=128&#038;url=https://www.anthropic.com/claude-code
+默认icon太模糊了
 ```

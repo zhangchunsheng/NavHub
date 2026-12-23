@@ -108,7 +108,7 @@ include( 'templates/header-nav.php' );
                             <div class="col-12 col-sm-12 col-lg-4 mt-4 mt-lg-0">
                                 
                                 <?php if (io_get_option('ad_right_s'))
-                                    echo '<div class="ad ad-right">' . stripslashes(io_get_option('ad_right')) . '</div>'; ?>
+                                    echo '<div class="ad ad-right">' . navhub_decode_stored_code( stripslashes( io_get_option('ad_right') ) ) . '</div>'; ?>
                                 
                             </div>
                         </div>
@@ -175,7 +175,7 @@ include( 'templates/header-nav.php' );
                 ?>
             </div>
         
-        <?php if(io_get_option('ad_footer_s')) echo '<div class="ad ad-footer">' . stripslashes( io_get_option('ad_footer') ) . '</div>'; ?>
+        <?php if(io_get_option('ad_footer_s')) echo '<div class="ad ad-footer">' . navhub_decode_stored_code( stripslashes( io_get_option('ad_footer') ) ) . '</div>'; ?>
         
         </div>
         

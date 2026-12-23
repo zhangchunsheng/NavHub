@@ -294,8 +294,8 @@ function navhub_vue_site_detail( $detail_post ) {
         'editUrl'      => current_user_can( 'edit_post', $detail_post->ID ) ? get_edit_post_link( $detail_post->ID ) : '',
         'related'      => $related,
         'commentsHtml' => $comments_html,
-        'adRight'      => io_get_option( 'ad_right_s' ) ? stripslashes( io_get_option( 'ad_right', '' ) ) : '',
-        'adFooter'     => io_get_option( 'ad_footer_s' ) ? stripslashes( io_get_option( 'ad_footer', '' ) ) : '',
+        'adRight'      => io_get_option( 'ad_right_s' ) ? navhub_decode_stored_code( stripslashes( io_get_option( 'ad_right', '' ) ) ) : '',
+        'adFooter'     => io_get_option( 'ad_footer_s' ) ? navhub_decode_stored_code( stripslashes( io_get_option( 'ad_footer', '' ) ) ) : '',
     );
 }
 
