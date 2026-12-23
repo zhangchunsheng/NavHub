@@ -15,6 +15,22 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 $__visible = io_is_visible(get_post_meta(get_the_ID(), '_visible', true));
 if($__visible === 0){
     wp_safe_redirect( home_url() );
+    exit;
+}
+
+if ( function_exists( 'navhub_vue_app_enabled' ) && navhub_vue_app_enabled() ) {
+    get_header();
+    ?>
+    <div id="app" class="navhub-app"></div>
+    <noscript>
+        <main style="max-width:720px;margin:80px auto;padding:24px;font-family:sans-serif;text-align:center">
+            <h1><?php the_title(); ?></h1>
+            <p>请启用 JavaScript，以查看网址详情、相关导航和评论。</p>
+        </main>
+    </noscript>
+    <?php
+    get_footer();
+    return;
 }
 
 get_header();

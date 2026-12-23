@@ -15,7 +15,7 @@ define( 'THEME_URL', get_bloginfo('template_directory') );
 function theme_load_scripts() {
 	$theme_version = esc_attr(wp_get_theme()->get('Version'));
 
-	if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) {
+	if ( function_exists( 'navhub_vue_app_enabled' ) && navhub_vue_app_enabled() ) {
 		navhub_enqueue_vue_app();
 		return;
 	}

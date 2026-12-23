@@ -1,7 +1,7 @@
 NavHub 烙馍网导航
 ================
 
-NavHub 是一个 WordPress 网址导航主题。首页使用 Vue 3、Vite 和 Tailwind CSS，WordPress 继续负责网址、分类、公告、用户登录、访客投稿和主题设置。编译后的前端资源已随主题提供，普通安装不需要 Node.js。
+NavHub 是一个 WordPress 网址导航主题。首页和网址详情页使用 Vue 3、Vite 和 Tailwind CSS，WordPress 继续负责网址、分类、公告、用户登录、访客投稿和主题设置。编译后的前端资源已随主题提供，普通安装不需要 Node.js。
 
 主要功能
 --------
@@ -11,7 +11,7 @@ NavHub 是一个 WordPress 网址导航主题。首页使用 Vue 3、Vite 和 Ta
 - 明暗主题：自动保存访客选择，并支持减少动画偏好和键盘焦点。
 - WordPress 数据：使用现有 sites、favorites、bulletin、主题选项和当前用户会话。
 - 受限内容：登录可见分类显示登录提示，管理员可见内容继续按原规则隐藏。
-- 原 PHP 首页保留为编译资源缺失时的回退，其他 WordPress 页面继续使用原模板。
+- 原 PHP 首页和网址详情页保留为编译资源缺失时的回退，其他 WordPress 页面继续使用原模板。
 
 一、环境要求
 ------------
@@ -148,12 +148,13 @@ Vue 首页使用方形标志和动态站点名称，因此仍可在后台替换 
 
 九、主要 PHP 文件
 ---------------
-- inc/vue-app.php：Vite 资源加载、WordPress 数据桥和登录信息。
+- inc/vue-app.php：Vite 资源加载、首页/详情数据桥、登录信息、相关网址和评论数据。
 - inc/register.php：前台与后台资源注册；Vue 资源缺失时回退。
 - inc/post-type.php：sites、bulletin 和 favorites 内容模型。
 - inc/seed.php：WP-CLI 内容导入命令。
 - inc/inc.php：全局 WordPress 钩子及 head 自定义代码。
 - index.php：Vue 首页挂载点和原 PHP 回退。
+- single-sites.php：Vue 详情页挂载点和原 PHP 回退。
 - css/admin.css：仅调整 Codestar 字段布局，采用 WordPress 原生后台配色；不覆盖核心菜单、顶栏、按钮、表格和通知样式。
 - .github/workflows/release.yml：标签发布工作流。
 

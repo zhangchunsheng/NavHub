@@ -10,13 +10,20 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /**
  * The compiled application is required. The PHP templates remain a fallback.
  */
-function navhub_vue_home_enabled() {
-    if ( is_admin() || ( ! is_home() && ! is_front_page() ) ) {
+function navhub_vue_app_enabled() {
+    if ( is_admin() || ( ! is_home() && ! is_front_page() && ! is_singular( 'sites' ) ) ) {
         return false;
     }
 
     $entry = navhub_vue_manifest_entry();
     return $entry && file_exists( get_theme_file_path( '/assets/dist/' . $entry['file'] ) );
+}
+
+/**
+ * Backward-compatible name used by the original home integration.
+ */
+function navhub_vue_home_enabled() {
+    return navhub_vue_app_enabled();
 }
 
 /**
@@ -68,6 +75,9 @@ function navhub_enqueue_vue_app() {
     }
 
     wp_enqueue_script( 'navhub-vue-app', get_theme_file_uri( '/assets/dist/' . $entry['file'] ), array(), $version, true );
+    if ( is_singular( 'sites' ) && comments_open() && get_option( 'thread_comments' ) ) {
+        wp_enqueue_script( 'comment-reply' );
+    }
     wp_add_inline_script(
         'navhub-vue-app',
         'window.NavHubData = ' . wp_json_encode( navhub_get_vue_data(), JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT | JSON_UNESCAPED_UNICODE ) . ';',
@@ -126,6 +136,26 @@ function navhub_vue_site_image( $post, $link_url ) {
 }
 
 /**
+ * Convert a sites post to the shared card shape used by home and detail pages.
+ */
+function navhub_vue_format_site( $post ) {
+    if ( 1 !== io_is_visible( get_post_meta( $post->ID, '_visible', true ) ) ) {
+        return false;
+    }
+
+    $link_url = get_post_meta( $post->ID, '_sites_link', true );
+    $description = get_post_meta( $post->ID, '_sites_sescribe', true );
+    return array(
+        'id'          => (int) $post->ID,
+        'title'       => get_the_title( $post ),
+        'url'         => $link_url ? $link_url : get_permalink( $post ),
+        'description' => $description ? $description : io_get_excerpt( 90, '_seo_desc', '...', $post ),
+        'image'       => navhub_vue_site_image( $post, $link_url ),
+        'permalink'   => get_permalink( $post ),
+    );
+}
+
+/**
  * Query the public sites assigned to a category.
  */
 function navhub_vue_category_sites( $term ) {
@@ -157,23 +187,115 @@ function navhub_vue_category_sites( $term ) {
 
     $sites = array();
     foreach ( $posts as $post ) {
-        if ( 1 !== io_is_visible( get_post_meta( $post->ID, '_visible', true ) ) ) {
-            continue;
+        $site = navhub_vue_format_site( $post );
+        if ( $site ) {
+            $sites[] = $site;
         }
-
-        $link_url = get_post_meta( $post->ID, '_sites_link', true );
-        $description = get_post_meta( $post->ID, '_sites_sescribe', true );
-        $sites[] = array(
-            'id'          => (int) $post->ID,
-            'title'       => get_the_title( $post ),
-            'url'         => $link_url ? $link_url : get_permalink( $post ),
-            'description' => $description ? $description : io_get_excerpt( 90, '_seo_desc', '...', $post ),
-            'image'       => navhub_vue_site_image( $post, $link_url ),
-            'permalink'   => get_permalink( $post ),
-        );
     }
 
     return $sites;
+}
+
+/**
+ * Build the current sites detail, related cards and server-rendered comments.
+ */
+function navhub_vue_site_detail( $detail_post ) {
+    $permalink = get_permalink( $detail_post );
+    $visibility = io_is_visible( get_post_meta( $detail_post->ID, '_visible', true ) );
+    if ( 2 === $visibility ) {
+        return array(
+            'locked'   => true,
+            'loginUrl' => wp_login_url( $permalink ),
+        );
+    }
+
+    $link_url = get_post_meta( $detail_post->ID, '_sites_link', true );
+    $target_url = $link_url;
+    if ( $link_url && io_get_option( 'is_go' ) ) {
+        $target_url = home_url( '/go/?url=' . base64_encode( $link_url ) );
+    }
+
+    $categories = array();
+    $term_ids = array();
+    $terms = get_the_terms( $detail_post->ID, 'favorites' );
+    if ( ! empty( $terms ) && ! is_wp_error( $terms ) ) {
+        foreach ( $terms as $term ) {
+            $term_ids[] = (int) $term->term_id;
+            $term_link = get_term_link( $term );
+            $categories[] = array(
+                'id'   => (int) $term->term_id,
+                'name' => $term->name,
+                'slug' => $term->slug,
+                'url'  => is_wp_error( $term_link ) ? '' : $term_link,
+            );
+        }
+    }
+
+    $related = array();
+    if ( $term_ids ) {
+        $related_posts = get_posts(
+            array(
+                'post_type'      => 'sites',
+                'post_status'    => 'publish',
+                'posts_per_page' => 6,
+                'orderby'        => 'rand',
+                'post__not_in'   => array( $detail_post->ID ),
+                'tax_query'      => array(
+                    array(
+                        'taxonomy' => 'favorites',
+                        'field'    => 'id',
+                        'terms'    => $term_ids,
+                    ),
+                ),
+            )
+        );
+        foreach ( $related_posts as $related_post ) {
+            $site = navhub_vue_format_site( $related_post );
+            if ( $site ) {
+                $related[] = $site;
+            }
+        }
+    }
+
+    $qr_target = $link_url ? $link_url : $permalink;
+    $qr_url = 'https://api.qrserver.com/v1/create-qr-code/?size=150x150&margin=10&data=' . rawurlencode( $qr_target );
+    $qr_name = __( '手机查看', 'i_theme' );
+    $wechat_qr = get_post_meta( $detail_post->ID, '_wechat_qr', true );
+    if ( $wechat_qr ) {
+        $qr_url = $wechat_qr;
+        $qr_name = __( '公众号', 'i_theme' );
+    }
+
+    global $post;
+    $post = $detail_post;
+    setup_postdata( $post );
+    $content = apply_filters( 'the_content', $detail_post->post_content );
+    $comments_html = '';
+    if ( comments_open() || get_comments_number() ) {
+        ob_start();
+        comments_template();
+        $comments_html = ob_get_clean();
+    }
+    wp_reset_postdata();
+
+    return array(
+        'locked'       => false,
+        'id'           => (int) $detail_post->ID,
+        'title'        => get_the_title( $detail_post ),
+        'description'  => get_post_meta( $detail_post->ID, '_sites_sescribe', true ),
+        'content'      => $content,
+        'targetUrl'    => $target_url,
+        'image'        => navhub_vue_site_image( $detail_post, $link_url ),
+        'permalink'    => $permalink,
+        'categories'   => $categories,
+        'qrUrl'        => $qr_url,
+        'qrName'       => $qr_name,
+        'editUrl'      => current_user_can( 'edit_post', $detail_post->ID ) ? get_edit_post_link( $detail_post->ID ) : '',
+        'related'      => $related,
+        'commentsHtml' => $comments_html,
+        'adRight'      => io_get_option( 'ad_right_s' ) ? stripslashes( io_get_option( 'ad_right', '' ) ) : '',
+        'adFooter'     => io_get_option( 'ad_footer_s' ) ? stripslashes( io_get_option( 'ad_footer', '' ) ) : '',
+    );
 }
 
 /**
@@ -290,7 +412,8 @@ function navhub_get_vue_data() {
         $police_url = 'http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=' . $matches[0];
     }
 
-    return array(
+    $data = array(
+        'page' => is_singular( 'sites' ) ? 'site-detail' : 'home',
         'site' => array(
             'name'          => get_bloginfo( 'name' ),
             'tagline'       => __( 'AI 工具导航', 'i_theme' ),
@@ -324,4 +447,10 @@ function navhub_get_vue_data() {
             'policeUrl' => $police_url,
         ),
     );
+
+    if ( is_singular( 'sites' ) ) {
+        $data['detail'] = navhub_vue_site_detail( get_queried_object() );
+    }
+
+    return $data;
 }

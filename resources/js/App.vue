@@ -131,6 +131,11 @@ const updateOnScroll = () => {
 onMounted(() => {
   window.addEventListener('scroll', updateOnScroll, { passive: true });
   updateOnScroll();
+  nextTick(() => {
+    if (window.location.hash.startsWith('#category-')) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView({ block: 'start' });
+    }
+  });
 });
 onBeforeUnmount(() => {
   window.removeEventListener('scroll', updateOnScroll);

@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "app.DQltHkPZ.js",
+    "file": "app.CMAJOjXj.js",
     "name": "preview",
     "src": "index.html",
     "isEntry": true,
@@ -8,20 +8,30 @@
       "resources/js/main.js"
     ]
   },
+  "resources/js/SiteDetailApp.vue": {
+    "file": "chunks/SiteDetailApp.JVcOV7yc.js",
+    "name": "SiteDetailApp",
+    "src": "resources/js/SiteDetailApp.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/main.js"
+    ]
+  },
   "resources/js/main.js": {
-    "file": "app.4mGBnkDn.js",
+    "file": "app.CWE-tLn1.js",
     "name": "app",
     "src": "resources/js/main.js",
     "isEntry": true,
     "dynamicImports": [
-      "resources/js/preview-data.js"
+      "resources/js/preview-data.js",
+      "resources/js/SiteDetailApp.vue"
     ],
     "css": [
-      "app.C12BIASl.css"
+      "app.IkVK0vDp.css"
     ]
   },
   "resources/js/preview-data.js": {
-    "file": "chunks/preview-data.CPbmRuW1.js",
+    "file": "chunks/preview-data.XEnTNI6T.js",
     "name": "preview-data",
     "src": "resources/js/preview-data.js",
     "isDynamicEntry": true

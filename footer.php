@@ -21,7 +21,7 @@ if ($police_icp = io_get_option('police_icp')) {
     }
 }
 ?>
-<?php if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) : ?>
+<?php if ( function_exists( 'navhub_vue_app_enabled' ) && navhub_vue_app_enabled() ) : ?>
         </div><!-- .page-container -->
 <?php else : ?>
             <footer class="main-footer sticky footer-type-1">

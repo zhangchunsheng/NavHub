@@ -10,7 +10,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) {
+if ( function_exists( 'navhub_vue_app_enabled' ) && navhub_vue_app_enabled() ) {
 	get_header();
 	?>
 	<div id="app" class="navhub-app"></div>

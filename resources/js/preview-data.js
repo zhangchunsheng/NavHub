@@ -19,7 +19,30 @@ const categories = groups.map(group => ({
   })),
 }));
 
+const isDetail = new URLSearchParams(window.location.search).has('site');
+const currentSite = categories[0].sites[0];
+const detail = {
+  locked: false,
+  id: 4,
+  title: currentSite.title,
+  description: currentSite.description,
+  content: '<p>ChatGPT 可用于日常问答、资料整理、文本写作和编程辅助。这里展示由 WordPress 正文输出的详情内容，并与首页使用同一套排版和明暗主题。</p><h2>使用场景</h2><ul><li>整理文章大纲并润色文字</li><li>分析文档和总结重点</li><li>解释代码与排查问题</li></ul><p>具体功能以工具官网为准。</p>',
+  targetUrl: currentSite.url,
+  image: currentSite.image,
+  permalink: '#',
+  categories: [{ id: 'ai-chat', name: 'AI聊天助手', slug: 'ai-chat', url: '/#category-ai-chat' }],
+  qrUrl: `https://api.qrserver.com/v1/create-qr-code/?size=150x150&margin=10&data=${encodeURIComponent(currentSite.url)}`,
+  qrName: '手机查看',
+  editUrl: '',
+  related: categories[0].sites.slice(1, 7),
+  commentsHtml: '<div id="comments" class="comments-area nh-panel mt-6 px-5 py-6 sm:px-8 sm:py-8"><div class="comment-respond"><h3 class="comment-reply-title">发表评论</h3><form class="comment-form mt-6 space-y-5"><label for="comment">评论内容</label><textarea id="comment" placeholder="分享你的使用体验"></textarea><div class="form-submit"><button class="nh-button" type="button">发表评论</button></div></form></div></div>',
+  adRight: '',
+  adFooter: '',
+};
+
 export default {
+  page: isDetail ? 'site-detail' : 'home',
+  detail: isDetail ? detail : null,
   site: {
     name: '烙馍网导航',
     tagline: 'AI 工具导航',

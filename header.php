@@ -35,7 +35,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </head> 
 <?php
 $navhub_body_class = 'page-body ' . io_get_option( 'theme_mode' );
-if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) {
+if ( function_exists( 'navhub_vue_app_enabled' ) && navhub_vue_app_enabled() ) {
 	$navhub_body_class .= ' navhub-vue-page';
 }
 ?>

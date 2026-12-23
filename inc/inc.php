@@ -561,6 +561,12 @@ new iconfont();
  
  
 add_filter('pre_get_avatar_data', function($args, $id_or_email){
+    // Reverse proxies can make WordPress report http even on an HTTPS site.
+    $args['scheme'] = 'https';
+    if ( ! empty( $args['url'] ) ) {
+        $args['url'] = set_url_scheme( $args['url'], 'https' );
+    }
+
     $gravatar_cdn = io_get_option('gravatar','chinayes');
     if($gravatar_cdn=='gravatar'){
         return $args;
@@ -642,7 +648,7 @@ add_filter('pre_get_avatar_data', function($args, $id_or_email){
     ]);
 
     $url            = add_query_arg(rawurlencode_deep($url_args), set_url_scheme($url, $args['scheme']));
-    $args['url']    = apply_filters('get_avatar_url', $url, $id_or_email, $args);
+    $args['url']    = set_url_scheme( apply_filters('get_avatar_url', $url, $id_or_email, $args), 'https' );
 
     return $args;
 

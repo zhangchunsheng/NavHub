@@ -15,4 +15,7 @@ https://nav.luomor.com/
 网站是多站点
 head中的代码被转义了&#60;script async src=&#34;https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
 后端管理，菜单样式等和wordpress保持一致
+后台管理Avatar photo为什么是http而不是https
+https://nav.luomor.com/sites/4.html/样式和首页不一致
+wp navhub seed是否支持多站点
 ```

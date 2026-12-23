@@ -4,7 +4,7 @@
 
 ## 项目概述
 
-NavHub 是一个 WordPress 网址导航主题。首页使用 Vue 3、Vite 和 Tailwind CSS，其他页面保留 PHP 模板、jQuery、Bootstrap 和 Font Awesome。WordPress 继续管理网址、分类、公告、用户会话、投稿和主题设置。
+NavHub 是一个 WordPress 网址导航主题。首页和网址详情页使用 Vue 3、Vite 和 Tailwind CSS，其他页面保留 PHP 模板、jQuery、Bootstrap 和 Font Awesome。WordPress 继续管理网址、分类、公告、用户会话、投稿和主题设置。
 
 `style.css` 声明 WordPress 6.0+（已测试至 6.6）和 PHP 5.6+。前台开发需要 Node.js 22.12+；普通安装直接使用已编译的 `assets/dist/`，不需要 Node.js。
 
@@ -44,7 +44,8 @@ wp navhub seed --update
 ## 前端架构
 
 - `resources/js/main.js`：启动 Vue；优先读取 `window.NavHubData`，独立预览时动态加载示例数据。
-- `resources/js/App.vue`：管理站内筛选、分类滚动、主题和移动抽屉状态。
+- `resources/js/App.vue`：管理首页的站内筛选、分类滚动、主题和移动抽屉状态。
+- `resources/js/SiteDetailApp.vue`：网址详情、二维码、相关网址及 WordPress 评论展示。
 - `resources/js/components/`：头部、账号菜单、分类侧栏、搜索区、卡片和页脚。
 - `resources/css/app.css`：Tailwind 入口、主题色、暗色模式和减少动画规则。
 - `data/ai-tools.json`：前端预览与 WP-CLI 共用的内容源；不要另建重复数据副本。
@@ -54,9 +55,9 @@ wp navhub seed --update
 
 ## WordPress 集成
 
-- `inc/vue-app.php` 读取 Vite manifest、加载模块脚本，并将网址、分类、公告、主题设置和当前登录用户注入 `window.NavHubData`。
+- `inc/vue-app.php` 读取 Vite manifest、加载模块脚本，并将网址、分类、公告、主题设置和当前登录用户注入 `window.NavHubData`；详情页还包含正文、二维码、相关网址和由 WordPress 输出的评论 HTML。
 - `inc/register.php` 在首页存在编译产物时只加载 Vue 资源；缺失时回退到原 PHP 首页。其他模板仍加载原 CSS/JS。
-- `index.php` 提供 Vue 挂载点和无 JavaScript 提示。`header.php` / `footer.php` 根据首页模式调整页面容器。
+- `index.php` 提供首页挂载点，`single-sites.php` 提供详情挂载点；两者都保留原 PHP 回退。`header.php` / `footer.php` 根据 Vue 页面模式调整容器。
 - 登录与退出完全使用 WordPress 会话；不要把 Cookie、密码或私密选项写入前端数据。
 - `inc/inc.php` 中的 `modify_head_js()` 在 `wp_head` 输出管理员自定义代码；纯 JavaScript 自动包裹 `<script>`，完整 `<script>` 标签保持原样。`navhub_decode_stored_code()` 兼容已实体编码的旧选项；多站点仅超级管理员可修改原始 head/footer 代码，单站点要求 `unfiltered_html`。
 

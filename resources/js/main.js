@@ -10,7 +10,13 @@ async function bootstrap() {
     config = module.default;
   }
 
-  createApp(App, {
+  let component = App;
+  if (config?.page === 'site-detail') {
+    const module = await import('./SiteDetailApp.vue');
+    component = module.default;
+  }
+
+  createApp(component, {
     config: config || { site: {}, user: {}, categories: [] },
   }).mount('#app');
 }
