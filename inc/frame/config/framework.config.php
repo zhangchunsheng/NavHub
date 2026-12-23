@@ -317,7 +317,7 @@ $options[] = array(
             'id' => 'code_head_js',
             'type' => 'wysiwyg',
             'title' => 'head自定义 js 代码',
-            'desc' => '显示在网站头部 &lt;/head&gt; 之前',
+            'desc' => '通过 wp_head 输出在 &lt;head&gt; 内；纯 JavaScript 会自动添加 script 标签',
             'after'    => '<p class="cs-text-muted">'.__('出现在网站头部 &lt;/head&gt; 前','io_setting').'</p>',
             'settings' => array(
                 'textarea_rows' => 5,

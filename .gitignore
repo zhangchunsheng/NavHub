@@ -14,3 +14,10 @@ composer.phar
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Frontend dependencies and local build state
+/node_modules/
+/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

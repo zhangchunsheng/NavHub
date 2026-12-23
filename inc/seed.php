@@ -77,7 +77,7 @@ class NavHub_Seed_Command {
             }
 
             foreach ( $group['sites'] as $site ) {
-                $post_id = $this->find_site_by_title( $site['title'] );
+                $post_id = $this->find_site( $site );
 
                 if ( $post_id && ! $update ) {
                     $counts['sites']['skipped']++;
@@ -142,6 +142,39 @@ class NavHub_Seed_Command {
                 $counts['sites']['skipped']
             )
         );
+    }
+
+    /**
+     * Find a site by its canonical link, then fall back to its exact title.
+     *
+     * @param array $site Site data.
+     * @return int Post ID, or 0 when not found.
+     */
+    private function find_site( $site ) {
+        $query = new WP_Query(
+            array(
+                'post_type'              => 'sites',
+                'post_status'            => 'any',
+                'posts_per_page'         => 1,
+                'fields'                 => 'ids',
+                'no_found_rows'          => true,
+                'update_post_meta_cache' => false,
+                'update_post_term_cache' => false,
+                'meta_query'             => array(
+                    array(
+                        'key'     => '_sites_link',
+                        'value'   => $site['url'],
+                        'compare' => '=',
+                    ),
+                ),
+            )
+        );
+
+        if ( ! empty( $query->posts ) ) {
+            return (int) $query->posts[0];
+        }
+
+        return $this->find_site_by_title( $site['title'] );
     }
 
     /**

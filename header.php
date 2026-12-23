@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo( 'charset' ); ?>">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <?php if ( is_home() || is_front_page() ) : ?>
 <title><?php bloginfo('name'); ?> | <?php bloginfo( 'description');?></title>
 <?php else : ?>
@@ -33,6 +33,12 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <link rel="apple-touch-icon" href="<?php echo io_get_option('apple_icon') ?>">
 <?php wp_head(); ?>
 </head> 
- <body <?php body_class('page-body '.io_get_option('theme_mode')) ?>>
+<?php
+$navhub_body_class = 'page-body ' . io_get_option( 'theme_mode' );
+if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) {
+	$navhub_body_class .= ' navhub-vue-page';
+}
+?>
+ <body <?php body_class( $navhub_body_class ); ?>>
     <div class="page-container">
       

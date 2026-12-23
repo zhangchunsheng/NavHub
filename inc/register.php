@@ -14,6 +14,11 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 define( 'THEME_URL', get_bloginfo('template_directory') );
 function theme_load_scripts() {
 	$theme_version = esc_attr(wp_get_theme()->get('Version'));
+
+	if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) {
+		navhub_enqueue_vue_app();
+		return;
+	}
     wp_register_style( 'font-awesome',      THEME_URL.'/css/font-awesome.min.css', array(), $theme_version, 'all'  );
 	wp_register_style( 'bootstrap',         THEME_URL.'/css/bootstrap.css', array(), $theme_version, 'all'  );
 	wp_register_style( 'nav',               THEME_URL.'/css/nav.css', array(), $theme_version );

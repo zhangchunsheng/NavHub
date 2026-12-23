@@ -4,59 +4,75 @@
 
 ## 项目概述
 
-NavHub 是一个传统的、由服务端渲染的 WordPress 导航主题，使用 PHP 模板、jQuery、Bootstrap、Font Awesome 以及随仓库附带的 JavaScript/CSS 静态资源。项目没有编译或依赖安装步骤，可直接修改 `css/nav.css` 和 `js/app.js` 中的可读代码。`js/app.js` 第一行是打包后的 perfect-scrollbar 代码，并非主题业务逻辑。
+NavHub 是一个 WordPress 网址导航主题。首页使用 Vue 3、Vite 和 Tailwind CSS，其他页面保留 PHP 模板、jQuery、Bootstrap 和 Font Awesome。WordPress 继续管理网址、分类、公告、用户会话、投稿和主题设置。
 
-`style.css` 中的当前主题元数据声明支持 WordPress 6.0+（已测试至 6.6）和 PHP 5.6+，同时要求启用固定链接。
+`style.css` 声明 WordPress 6.0+（已测试至 6.6）和 PHP 5.6+。前台开发需要 Node.js 22.12+；普通安装直接使用已编译的 `assets/dist/`，不需要 Node.js。
 
-## 开发与验证
-
-将此目录安装或软链接到 WordPress 的 `wp-content/themes/navhub`，然后启用 **NavHub** 主题。本仓库不能作为独立的 PHP 应用运行。启用主题后，以及修改重写规则后，需要在 WordPress 后台进入 **设置 → 固定链接 → 保存更改**，以刷新重写规则。
+## 常用命令
 
 ```bash
-# 检查单个 PHP 文件的语法
-php -l functions.php
+# 安装前端依赖
+npm ci
 
-# 检查主题中所有 PHP 文件的语法
-find . -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+# 启动包含 64 个示例工具的独立开发预览
+npm run dev
+
+# 构建 WordPress 资源和独立生产预览
+npm run build
+
+# 修改源码时监听构建
+npm run watch
+
+# 预览生产构建
+npm run preview
+
+# 检查单个 PHP 文件
+php -l inc/vue-app.php
+
+# 检查全部 PHP 文件
+find . -type f -name '*.php' -not -path './node_modules/*' -print0 | xargs -0 -n1 php -l
+
+# 导入 8 个分类、64 个 AI 工具；默认跳过已有内容
+wp navhub seed
+
+# 覆盖匹配内容，执行前需要备份数据库
+wp navhub seed --update
 ```
 
-项目未配置构建流程、代码规范检查框架、自动化测试套件或单个测试的运行命令。功能性修改需要在 WordPress 环境中验证。手动测试所需内容通过 **网址** 文章类型管理；导航分类最多两级，且父级分类不应添加网址。测试访客投稿时，请使用应用了 **投稿模板** 的页面。
+项目没有配置自动化测试套件。修改后至少执行 `npm run build` 和 PHP 语法检查，并在浏览器验证搜索、账号菜单、明暗模式及移动抽屉。真实 WordPress 功能需在安装环境中验证。
 
-## 代码架构
+## 前端架构
 
-### 启动流程与全局行为
+- `resources/js/main.js`：启动 Vue；优先读取 `window.NavHubData`，独立预览时动态加载示例数据。
+- `resources/js/App.vue`：管理站内筛选、分类滚动、主题和移动抽屉状态。
+- `resources/js/components/`：头部、账号菜单、分类侧栏、搜索区、卡片和页脚。
+- `resources/css/app.css`：Tailwind 入口、主题色、暗色模式和减少动画规则。
+- `data/ai-tools.json`：前端预览与 WP-CLI 共用的内容源；不要另建重复数据副本。
+- `vite.config.js`：同时构建 WordPress 入口和独立 `index.html` 预览。
 
-- `functions.php` 加载 `inc/inc.php`，后者是主题的核心加载入口。
-- `inc/inc.php` 加载内置的 Codestar 框架、静态资源注册、内容类型、首页查询和 AJAX 处理器；还包含 WordPress 全局钩子、搜索定制、可见性辅助函数、缩略图/favicon 辅助函数以及自定义 `/go/` 路由。
-- `inc/register.php` 注册所有前端资源，将 WordPress 自带的 jQuery 替换为内置的 jQuery 3.7.1，并向 JavaScript 暴露 `theme.ajaxurl`。主题选项控制是否启用懒加载。
+`assets/dist/` 是必须提交和发布的编译产物，不要手工编辑。发布工作流排除 `resources/`、Node 配置和开发文档，因此打标签前必须运行 `npm run build`。
 
-### 配置与内容模型
+## WordPress 集成
 
-Codestar Framework 1.0.2 随仓库存放在 `inc/frame/` 中，通过 WordPress 的 `init` 钩子初始化。主题相关配置位于：
+- `inc/vue-app.php` 读取 Vite manifest、加载模块脚本，并将网址、分类、公告、主题设置和当前登录用户注入 `window.NavHubData`。
+- `inc/register.php` 在首页存在编译产物时只加载 Vue 资源；缺失时回退到原 PHP 首页。其他模板仍加载原 CSS/JS。
+- `index.php` 提供 Vue 挂载点和无 JavaScript 提示。`header.php` / `footer.php` 根据首页模式调整页面容器。
+- 登录与退出完全使用 WordPress 会话；不要把 Cookie、密码或私密选项写入前端数据。
+- `inc/inc.php` 中的 `modify_head_js()` 在 `wp_head` 输出管理员自定义代码；纯 JavaScript 自动包裹 `<script>`，完整 `<script>` 标签保持原样。
 
-- `inc/frame/config/framework.config.php`：全局主题设置，保存在 WordPress 的 `_navhub_options` 选项中，通过 `io_get_option()` 读取。
-- `inc/frame/config/metabox.config.php`：单个导航网址的字段。
-- `inc/frame/config/taxonomy.config.php`：导航分类的图标、排序和可见性字段。
+## 内容模型与后台
 
-`inc/post-type.php` 注册 `sites` 和 `bulletin` 文章类型，以及供网址使用的层级分类法 `favorites`。后台字段、查询和模板共同依赖以下重要的元数据约定：
+Codestar Framework 位于 `inc/frame/`。主题配置在 `inc/frame/config/`，全局选项通过 `io_get_option()` 读取。
 
-- 网址：`_sites_link`、`_sites_sescribe`、`_sites_order`、`_thumbnail`、`_wechat_qr` 和 `_visible`。
-- 分类：`_term_order`、`_term_ico` 和 `_view_user`。
+`inc/post-type.php` 注册 `sites`、`bulletin` 和层级分类法 `favorites`。分类最多两级，父级分类不直接添加网址。共享元数据：
 
-网址和分类均按数值型排序字段降序排列。可见性统一通过 `io_is_visible()` 检查；新增查询或模板时，需保留公开、登录用户可见和管理员可见之间的区别。
+- 网址：`_sites_link`、`_sites_sescribe`、`_sites_order`、`_thumbnail`、`_wechat_qr`、`_visible`。
+- 分类：`_term_order`、`_term_ico`、`_view_user`。
 
-### 渲染流程与模板耦合
+网址和分类按数值排序字段降序排列。可见性必须通过 `io_is_visible()` 判断；Vue 数据桥也需保留公开、登录可见和管理员可见的区别。
 
-- `templates/header-nav.php` 构建侧边栏并赋值顶级分类数组 `$categories`。`index.php` 随后会复用该变量，因此模板的包含顺序不能随意调整。
-- 首页针对每个可见分类调用 `inc/fav-content.php` 中的 `fav_con()`。该函数按 `_sites_order` 排序执行 `WP_Query`，并渲染 `templates/site-card.php`。
-- 分类页、搜索页和网址详情页的相关内容模板也会使用 `templates/site-card.php`。该模板依赖调用方提供当前的 `$post`、`$link_url` 和 `$default_ico`，并不是拥有独立查询的模板。
-- 网址卡片可以打开 `single-sites.php` 详情页，也可以直接打开外部网址。可选的内链跳转使用 `/go/?url=<base64-encoded-url>`。未设置自定义图标时，会回退到配置的远程 favicon 服务。
-- `taxonomy-favorites.php` 处理分类页，`search.php` 复用网址卡片模板。`inc/inc.php` 中的搜索钩子同时查询文章和网址，并将匹配范围扩展到文章元数据。
+`inc/seed.php` 提供 `wp navhub seed`，优先按 URL、再按标题查重。不要在主题启用时自动导入或覆盖数据库。
 
-自定义重写规则将网址详情页映射为 `/sites/<ID>.html`，将跳转页映射为 `/go/`。`/go/` 路由由 `inc/inc.php` 通过 `custom_page` 分发至 `go.php`。
+原 PHP 回退仍使用 `inc/fav-content.php` 和 `templates/site-card.php`；卡片模板依赖调用方提供 `$post`、`$link_url` 和 `$default_ico`。访客投稿的生效处理器在 `inc/ajax.php`，`inc/contribute-ajax.php` 和 `inc/img-upload.php` 是已弃用副本。
 
-### 访客投稿与 AJAX
-
-`template-contribute.php` 同时包含投稿表单和内联 jQuery。表单通过 `theme.ajaxurl` 向 WordPress 的 `admin-ajax.php` 发送请求，使用 `contribute_post`、`img_upload` 和 `img_remove` 这三个 action。当前生效的处理器位于 `inc/ajax.php`；投稿成功后会生成待审核的 `sites` 文章，并写入上述元数据。`inc/contribute-ajax.php` 和 `inc/img-upload.php` 是已弃用的独立实现，应修改 `inc/ajax.php`，不要修改这些旧副本。
-
-翻译使用 `i_theme` 文本域及 `languages/` 目录下的文件，部分主题设置还使用 `io_setting` 文本域。
+详细安装、开发和发布说明见 `readme.txt`。

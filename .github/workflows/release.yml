@@ -30,7 +30,12 @@ jobs:
             ':(exclude).github' \
             ':(exclude)docs' \
             ':(exclude)CLAUDE.md' \
-            ':(exclude).gitignore'
+            ':(exclude).gitignore' \
+            ':(exclude)resources' \
+            ':(exclude)package.json' \
+            ':(exclude)package-lock.json' \
+            ':(exclude)vite.config.js' \
+            ':(exclude)index.html'
 
           echo "archive=${archive}" >> "${GITHUB_ENV}"
 

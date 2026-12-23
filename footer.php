@@ -21,6 +21,9 @@ if ($police_icp = io_get_option('police_icp')) {
     }
 }
 ?>
+<?php if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) : ?>
+        </div><!-- .page-container -->
+<?php else : ?>
             <footer class="main-footer sticky footer-type-1">
                 <div class="go-up">
                     <a href="#" rel="go-top">
@@ -114,6 +117,7 @@ if ($police_icp = io_get_option('police_icp')) {
         }, 500);
     });
     </script>
+<?php endif; ?>
 <?php endif; ?>
 <?php wp_footer(); ?>
 <!-- 自定义代码 -->

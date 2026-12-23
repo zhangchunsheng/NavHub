@@ -10,6 +10,22 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
+if ( function_exists( 'navhub_vue_home_enabled' ) && navhub_vue_home_enabled() ) {
+	get_header();
+	?>
+	<div id="app" class="navhub-app"></div>
+	<noscript>
+		<main style="max-width:720px;margin:80px auto;padding:24px;font-family:sans-serif;text-align:center">
+			<h1><?php bloginfo( 'name' ); ?></h1>
+			<p><?php bloginfo( 'description' ); ?></p>
+			<p>请启用 JavaScript，以使用工具搜索、分类导航和账号菜单。</p>
+		</main>
+	</noscript>
+	<?php
+	get_footer();
+	return;
+}
+
 get_header();
 
 include( 'templates/header-nav.php' );

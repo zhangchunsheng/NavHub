@@ -27,6 +27,7 @@ require_once get_theme_file_path() .'/inc/register.php';
 require_once get_theme_file_path() .'/inc/post-type.php';
 require_once get_theme_file_path() .'/inc/fav-content.php';
 require_once get_theme_file_path() .'/inc/ajax.php';
+require_once get_theme_file_path() .'/inc/vue-app.php';
 
 if ( defined( 'WP_CLI' ) && WP_CLI ) {
 	require_once get_theme_file_path() .'/inc/seed.php';
@@ -404,12 +405,20 @@ function modify_css(){
 	}
 }
 function modify_head_js(){
-	if (io_get_option("code_head_js",'')) {
-		$js = io_get_option("code_head_js");
-		echo $js;
+	$js = trim( (string) io_get_option( 'code_head_js', '' ) );
+	if ( '' === $js ) {
+		return;
 	}
+
+	// Administrators may enter either bare JavaScript or complete script elements.
+	if ( false === stripos( $js, '<script' ) ) {
+		$js = '<script type="text/javascript">' . $js . '</script>';
+	}
+
+	// Intentionally output trusted administrator code inside header.php's wp_head().
+	echo $js;
 }
-add_action('wp_head','modify_head_js');
+add_action( 'wp_head', 'modify_head_js', 20 );
 
 if ( is_admin() ) {   
     add_action('admin_init','remove_submenu');  

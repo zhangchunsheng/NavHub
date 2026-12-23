@@ -7,7 +7,7 @@ claude
 美化后台管理页面
 增加github action，自动打包为zip，提交tag触发，release版本号为tag名称
 网站https://nav.luomor.com/
-1.使用tailwind重构页面，重新设计页面，参考https://ai-bot.cn/
+1.使用vue+vite+tailwind重构页面，重新设计页面，参考https://ai-bot.cn/，网页增加登录信息，后台添加代码head自定义 js 代码应该在head标签中
 2.重新生成网站logo
 3.内容填充，从网站https://ai-bot.cn/获取内容更新
 4.生成readme.txt
