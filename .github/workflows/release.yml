@@ -1,0 +1,44 @@
+name: Package and release
+
+on:
+  push:
+    tags:
+      - '*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build theme release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out tag
+        uses: actions/checkout@v4
+
+      - name: Package WordPress theme
+        shell: bash
+        run: |
+          set -euo pipefail
+          safe_version="${GITHUB_REF_NAME//\//-}"
+          archive="release/NavHub-${safe_version}.zip"
+
+          mkdir -p release
+          git archive --format=zip --prefix=NavHub/ --output="${archive}" HEAD -- \
+            . \
+            ':(exclude).github' \
+            ':(exclude)docs' \
+            ':(exclude)CLAUDE.md' \
+            ':(exclude).gitignore'
+
+          echo "archive=${archive}" >> "${GITHUB_ENV}"
+
+      - name: Create GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: ${{ github.ref_name }}
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: ${{ env.archive }}
