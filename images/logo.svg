@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="72" viewBox="0 0 260 72" role="img" aria-labelledby="title">
+  <title id="title">烙馍网导航 NavHub</title>
+  <rect x="2" y="4" width="64" height="64" rx="18" fill="#152137"/>
+  <path d="M18 48V24l28 24V24" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="18" cy="48" r="5" fill="#4c76e8" stroke="#fff" stroke-width="2"/>
+  <circle cx="46" cy="24" r="5" fill="#8da9ff" stroke="#fff" stroke-width="2"/>
+  <text x="82" y="35" fill="#fff" font-family="-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif" font-size="24" font-weight="700">烙馍网导航</text>
+  <text x="84" y="54" fill="#94a3b8" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.7">NAV.LUOMOR.COM</text>
+</svg>

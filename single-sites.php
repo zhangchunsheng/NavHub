@@ -1,167 +1,103 @@
-<?php 
-/*
- * @Theme Name:NavHub
- * @Theme URI:https://nav.luomor.com/
- * @Author: Peter
- * @Author URI: https://www.luomor.com/
- * @Date: 2026-02-22 21:26:05
- * @LastEditors: Peter
- * @LastEditTime: 2026-06-04 22:13:44
- * @FilePath: /NavHub/single-sites.php
- * @Description: 
- */
+<?php
+/* Single site detail. */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-$__visible = io_is_visible(get_post_meta(get_the_ID(), '_visible', true));
-if($__visible === 0){
-    wp_safe_redirect( home_url() );
+$__visible = io_is_visible( get_post_meta( get_the_ID(), '_visible', true ) );
+if ( $__visible === 0 ) {
+	wp_safe_redirect( home_url() );
+	exit;
 }
 
 get_header();
-
 include( 'templates/header-nav.php' );
-
 ?>
-<div class="main-content page">
-    
-<?php include( 'templates/header-banner.php' ); ?>
+<div class="main-content">
+	<?php include( 'templates/header-banner.php' ); ?>
+	<main class="mx-auto w-full max-w-6xl px-4 py-8 sm:px-6 lg:px-10">
+		<article class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900 sm:p-8">
+			<?php if ( $__visible == 2 ) : ?>
+				<div class="text-center text-slate-500 dark:text-slate-400"><?php _e( '此内容需登陆后查看', 'i_theme' ); ?></div>
+			<?php else : ?>
+				<?php while ( have_posts() ) : the_post();
+					$site_id       = get_the_ID();
+					$m_link_url    = get_post_meta( $site_id, '_sites_link', true );
+					$m_thumbnail   = get_post_meta( $site_id, '_thumbnail', true );
+					$default_ico   = get_theme_file_uri( '/images/favicon.png' );
+					$imgurl        = $m_thumbnail ?: ( $m_link_url ? io_get_option( 'ico_url' ) . format_url( $m_link_url ) . io_get_option( 'ico_png' ) : $default_ico );
+					$description   = get_post_meta( $site_id, '_sites_sescribe', true );
+					$qrurl         = '//api.qrserver.com/v1/create-qr-code/?size=150x150&margin=10&data=' . rawurlencode( $m_link_url ?: get_permalink( $site_id ) );
+					$qrname        = __( '手机查看', 'i_theme' );
+					if ( get_post_meta( $site_id, '_wechat_qr', true ) ) {
+						$qrurl  = get_post_meta( $site_id, '_wechat_qr', true );
+						$qrname = __( '公众号', 'i_theme' );
+					}
+				?>
+				<div class="grid gap-7 md:grid-cols-[140px_1fr] md:items-center">
+					<div class="flex h-36 w-36 items-center justify-center rounded-3xl bg-slate-100 dark:bg-slate-800">
+						<img class="h-24 w-24 rounded-2xl object-cover" src="<?php echo esc_url( $imgurl ); ?>" alt="<?php echo esc_attr( get_the_title() ); ?>" onerror="this.onerror=null;this.src='<?php echo esc_js( $default_ico ); ?>'">
+					</div>
+					<div class="min-w-0">
+						<div class="mb-3 flex flex-wrap gap-2">
+							<?php $terms = get_the_terms( $site_id, 'favorites' ); ?>
+							<?php if ( ! empty( $terms ) && ! is_wp_error( $terms ) ) : foreach ( $terms as $term ) : ?>
+								<a class="rounded-lg bg-nav-50 px-3 py-1 text-xs font-medium text-nav-600 dark:bg-nav-900/60 dark:text-nav-100" href="<?php echo esc_url( get_term_link( $term, 'favorites' ) ); ?>"><?php echo esc_html( $term->name ); ?></a>
+							<?php endforeach; endif; ?>
+						</div>
+						<h1 class="text-3xl font-bold text-slate-900 dark:text-white"><?php the_title(); ?></h1>
+						<?php if ( $description ) : ?><p class="mt-3 leading-7 text-slate-500 dark:text-slate-400"><?php echo esc_html( $description ); ?></p><?php endif; ?>
+						<div class="mt-5 flex flex-wrap gap-3">
+							<?php if ( $m_link_url ) : ?>
+								<a href="<?php echo io_get_option( 'is_go' ) ? esc_url( home_url() . '/go/?url=' . base64_encode( $m_link_url ) ) : esc_url( $m_link_url ); ?>" target="_blank" rel="noopener" class="nh-button"><?php _e( '链接直达', 'i_theme' ); ?><i class="fa fa-external-link" aria-hidden="true"></i></a>
+							<?php endif; ?>
+							<span class="group relative">
+								<button type="button" class="nh-button-secondary"><i class="fa fa-qrcode" aria-hidden="true"></i><?php echo esc_html( $qrname ); ?></button>
+								<span class="pointer-events-none absolute left-0 top-full z-20 mt-3 hidden rounded-xl border border-slate-200 bg-white p-2 shadow-xl group-hover:block group-focus-within:block dark:border-slate-700 dark:bg-slate-800"><img src="<?php echo esc_url( $qrurl ); ?>" class="h-36 w-36 rounded-lg" alt="<?php echo esc_attr( $qrname ); ?>"></span>
+							</span>
+						</div>
+					</div>
+				</div>
+				<div class="nh-prose mt-8 border-t border-slate-200 pt-7 dark:border-slate-800">
+					<?php if ( get_the_content() ) : the_content(); else : echo esc_html( $description ); endif; ?>
+				</div>
+				<?php edit_post_link( __( '编辑', 'i_theme' ), '<span class="mt-5 inline-block text-sm">', '</span>' ); ?>
+				<?php endwhile; ?>
+			<?php endif; ?>
+		</article>
 
-    <div class="container">
-        <div class="row mt-5 mt-sm-0">
-            <div class="col-12 mx-auto">
-                <div class="panel panel-default"> 
-                    <?php
-                    if($__visible == 2){
-                        echo '<div class="login-notice my-2">'.__('此内容需登陆后查看','i_theme').'</div>';
-                    } else {
-                        ?>
-                    <div class="panel-body my-4 ">
-                        <?php while (have_posts()):
-                            the_post(); ?>
-                        <div class="row">
-                            <div class="col-12 col-sm-4 col-lg-3">
-                                <?php
-                                $m_link_url  = get_post_meta($post->ID, '_sites_link', true);
-                                $m_thumbnail = get_post_meta(get_the_ID(), '_thumbnail', true);
-                                if ($m_thumbnail == '' && $m_link_url == '')
-                                    $imgurl = get_theme_file_uri('/images/favicon.png');
-                                else
-                                    $imgurl = $m_thumbnail ? $m_thumbnail : (io_get_option('ico_url') . format_url($m_link_url) . io_get_option('ico_png'));
-                                $sitetitle = get_the_title();
-                                ?>
-                                <div class="siteico">
-                                    <div class="blur blur-layer" style="background: transparent url(<?php echo $imgurl ?>) no-repeat center center;-webkit-background-size: cover;-moz-background-size: cover;-o-background-size: cover;background-size: cover;animation: rotate 30s linear infinite;"></div>
-                                    <img class="img-cover" src="<?php echo $imgurl ?>" alt="<?php echo $sitetitle ?>" title="<?php echo $sitetitle ?>">
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-8 col-lg-5 mt-4 mt-md-0">
-                                <div class="site-body p-xl-4">
-                                    <?php
-                                    $terms = get_the_terms(get_the_ID(), 'favorites');
-                                    if (!empty($terms)) {
-                                        foreach ($terms as $term) {
-                                            $name = $term->name;
-                                            $link = esc_url(get_term_link($term, 'res_category'));
-                                            echo " <a class='btn-cat' href='$link'>" . $name . "</a>";
-                                        }
-                                    }
-                                    ?>
-                                    <div class="site-name h3"><?php echo $sitetitle ?></div>
-                                    <div class="mt-2">
-                                
-                                            <p><?php echo get_post_meta(get_the_ID(), '_sites_sescribe', true) ?></p>
-                                        <?php
-                                        $m_post_link_url = $m_link_url ?: get_permalink($post->ID);
-                                        $qrurl           = "//api.qrserver.com/v1/create-qr-code/?size=150x150&margin=10&data=" . $m_post_link_url;
-                                        $qrname          = __("手机查看", "i_theme");
-                                        if (get_post_meta(get_the_ID(), '_wechat_qr', true)) {
-                                            $qrurl  = get_post_meta(get_the_ID(), '_wechat_qr', true);
-                                            $qrname = __("公众号", "i_theme");
-                                        }
-                                        ?>
-                                        <div class="site-go mt-3">
-                                        <?php if ($m_link_url != ""): ?>
-                                        <a style="margin-right: 10px;" href="<?php echo io_get_option('is_go') ? home_url() . '/go/?url=' . base64_encode($m_link_url) : $m_link_url ?>" title="<?php echo $sitetitle ?>" target="_blank" class="btn btn-arrow"><span><?php _e('链接直达', 'i_theme') ?><i class="fa fa-angle-right"></i></span></a>
-                                        <?php endif; ?>
-                                        <a href="javascript:" class="btn btn-arrow"  data-toggle="tooltip" data-placement="bottom" title="" data-html="true" data-original-title="<img src='<?php echo $qrurl ?>' width='150'>"><span><?php echo $qrname ?><i class="fa fa-qrcode"></i></span></a>
-                                        </div>
-                                    </div>
+		<?php if ( io_get_option( 'ad_right_s' ) ) : ?><aside class="mt-6 overflow-hidden rounded-2xl"><?php echo stripslashes( io_get_option( 'ad_right' ) ); ?></aside><?php endif; ?>
 
-                                </div>
-                            </div>
-                            <div class="col-12 col-sm-12 col-lg-4 mt-4 mt-lg-0">
-                                
-                                <?php if (io_get_option('ad_right_s'))
-                                    echo '<div class="ad ad-right">' . stripslashes(io_get_option('ad_right')) . '</div>'; ?>
-                                
-                            </div>
-                        </div>
-                        <div class="mt-4 pt-4 border-top">
-                            <?php
-                            $contentinfo = get_the_content();
-                            if ($contentinfo) {
-                                the_content();
-                            } else {
-                                echo get_post_meta(get_the_ID(), '_sites_sescribe', true);
-                            }
-                            ?>
-
-                        </div>
-                        <?php endwhile; ?>
-                    </div>
-                    <?php 
-                        edit_post_link(__('编辑', 'i_theme'), '<span class="edit-link">', '</span>');
-                    }
-                    ?>
-                </div>
-
-                <h4 class="text-gray mt-4"><i class="icon-io-tag" style="margin-right: 27px;" id="relevant_c"></i><?php _e('相关导航','i_theme') ?></h4>
-                <div class="row mb-5"> 
-                    <?php
-                    $post_num = 6;
-                    $i = 0;
-                    if ($i < $post_num) {
-                        $custom_taxterms = wp_get_object_terms( $post->ID,'favorites', array('fields' => 'ids') );
-                        $args = array(
-                        'post_type' => 'sites',// 文章类型
-                        'post_status' => 'publish',
-                        'posts_per_page' => 6, // 文章数量
-                        'orderby' => 'rand', // 随机排序
-                        'tax_query' => array(
-                            array(
-                                'taxonomy' => 'favorites', // 分类法
-                                'field' => 'id',
-                                'terms' => $custom_taxterms
-                            )
-                        ),
-                        'post__not_in' => array ($post->ID), // 排除当前文章
-                        );
-                        $related_items = new WP_Query( $args ); 
-                        if ($related_items->have_posts()) :
-                            while ( $related_items->have_posts() ) : $related_items->the_post();
-                            $link_url = get_post_meta($post->ID, '_sites_link', true); 
-                            $default_ico = get_theme_file_uri('/images/favicon.png');
-                            if(io_is_visible( get_post_meta($post->ID, '_visible', true))):
-                            ?>
-                                <div class="xe-card col-sm-6 col-md-4 <?php echo get_post_meta($post->ID, '_wechat_qr', true)? 'wechat':''?>">
-                                <?php include( 'templates/site-card.php' ); ?>
-                                </div>
-                            <?php endif; $i++; endwhile; endif; wp_reset_postdata();
-                    }
-                    if ($i == 0) echo '<div class="col-lg-12"><div class="nothing">'.__('没有相关内容!','i_theme').'</div></div>';
-                    ?>
-                </div> 
-
-                <?php
-                if (comments_open() || get_comments_number()) {
-                    comments_template();
-                }
-                ?>
-            </div>
-        
-        <?php if(io_get_option('ad_footer_s')) echo '<div class="ad ad-footer">' . stripslashes( io_get_option('ad_footer') ) . '</div>'; ?>
-        
-        </div>
-        
-    </div>
+		<section class="mt-12" aria-labelledby="related-title">
+			<h2 id="related-title" class="mb-5 text-xl font-semibold text-slate-800 dark:text-slate-100"><?php _e( '相关导航', 'i_theme' ); ?></h2>
+			<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+			<?php
+			$related_items = null;
+			if ( isset( $site_id ) ) {
+				$custom_taxterms = wp_get_object_terms( $site_id, 'favorites', array( 'fields' => 'ids' ) );
+				$related_items = new WP_Query( array(
+					'post_type'      => 'sites',
+					'post_status'    => 'publish',
+					'posts_per_page' => 6,
+					'orderby'        => 'rand',
+					'tax_query'      => array( array( 'taxonomy' => 'favorites', 'field' => 'id', 'terms' => $custom_taxterms ) ),
+					'post__not_in'   => array( $site_id ),
+				) );
+				if ( $related_items->have_posts() ) :
+					while ( $related_items->have_posts() ) : $related_items->the_post();
+						$link_url    = get_post_meta( $post->ID, '_sites_link', true );
+						$default_ico = get_theme_file_uri( '/images/favicon.png' );
+						if ( io_is_visible( get_post_meta( $post->ID, '_visible', true ) ) ) {
+							include( 'templates/site-card.php' );
+						}
+					endwhile;
+				else : ?>
+					<p class="text-slate-500 dark:text-slate-400"><?php _e( '没有相关内容!', 'i_theme' ); ?></p>
+				<?php endif;
+				wp_reset_postdata();
+			}
+			?>
+			</div>
+		</section>
+		<?php if ( comments_open() || get_comments_number() ) : comments_template(); endif; ?>
+		<?php if ( io_get_option( 'ad_footer_s' ) ) : ?><aside class="mt-8 overflow-hidden rounded-2xl"><?php echo stripslashes( io_get_option( 'ad_footer' ) ); ?></aside><?php endif; ?>
+	</main>
 <?php get_footer(); ?>

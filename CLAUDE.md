@@ -4,7 +4,7 @@
 
 ## 项目概述
 
-NavHub 是一个传统的、由服务端渲染的 WordPress 导航主题，使用 PHP 模板、jQuery、Bootstrap、Font Awesome 以及随仓库附带的 JavaScript/CSS 静态资源。项目没有编译或依赖安装步骤，可直接修改 `css/nav.css` 和 `js/app.js` 中的可读代码。`js/app.js` 第一行是打包后的 perfect-scrollbar 代码，并非主题业务逻辑。
+NavHub 是一个传统的、由服务端渲染的 WordPress 导航主题，使用 PHP 模板、Tailwind CSS、原生 JavaScript、jQuery 和 Font Awesome。前台加载编译后的 `css/tailwind.css`，不再加载 Bootstrap、`css/nav.css` 或 `js/app.js`。样式源文件为 `resources/css/app.css`，修改后必须重新构建；导航交互位于 `js/navigation.js`。
 
 `style.css` 中的当前主题元数据声明支持 WordPress 6.0+（已测试至 6.6）和 PHP 5.6+，同时要求启用固定链接。
 
@@ -13,6 +13,15 @@ NavHub 是一个传统的、由服务端渲染的 WordPress 导航主题，使�
 将此目录安装或软链接到 WordPress 的 `wp-content/themes/navhub`，然后启用 **NavHub** 主题。本仓库不能作为独立的 PHP 应用运行。启用主题后，以及修改重写规则后，需要在 WordPress 后台进入 **设置 → 固定链接 → 保存更改**，以刷新重写规则。
 
 ```bash
+# 安装 Tailwind 构建依赖
+npm install
+
+# 构建压缩后的 css/tailwind.css
+npm run build:css
+
+# 修改 PHP 模板或 JavaScript 时监听并自动构建
+npm run watch:css
+
 # 检查单个 PHP 文件的语法
 php -l functions.php
 
@@ -20,7 +29,7 @@ php -l functions.php
 find . -type f -name '*.php' -print0 | xargs -0 -n1 php -l
 ```
 
-项目未配置构建流程、代码规范检查框架、自动化测试套件或单个测试的运行命令。功能性修改需要在 WordPress 环境中验证。手动测试所需内容通过 **网址** 文章类型管理；导航分类最多两级，且父级分类不应添加网址。测试访客投稿时，请使用应用了 **投稿模板** 的页面。
+项目未配置自动化测试套件或单个测试的运行命令。功能性修改需要在 WordPress 环境中验证。手动测试所需内容通过 **网址** 文章类型管理；导航分类最多两级，且父级分类不应添加网址。测试访客投稿时，请使用应用了 **投稿模板** 的页面。可通过 `wp navhub seed` 导入 `data/ai-tools.php` 中的演示内容，`--update` 会覆盖同名网址。
 
 ## 代码架构
 
@@ -28,7 +37,7 @@ find . -type f -name '*.php' -print0 | xargs -0 -n1 php -l
 
 - `functions.php` 加载 `inc/inc.php`，后者是主题的核心加载入口。
 - `inc/inc.php` 加载内置的 Codestar 框架、静态资源注册、内容类型、首页查询和 AJAX 处理器；还包含 WordPress 全局钩子、搜索定制、可见性辅助函数、缩略图/favicon 辅助函数以及自定义 `/go/` 路由。
-- `inc/register.php` 注册所有前端资源，将 WordPress 自带的 jQuery 替换为内置的 jQuery 3.7.1，并向 JavaScript 暴露 `theme.ajaxurl`。主题选项控制是否启用懒加载。
+- `inc/register.php` 注册 Tailwind、导航脚本和懒加载资源，将 WordPress 自带的 jQuery 替换为内置的 jQuery 3.7.1，并向 JavaScript 暴露 `theme.ajaxurl`。`css/admin.css` 仅在后台加载。
 
 ### 配置与内容模型
 

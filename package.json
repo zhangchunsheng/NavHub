@@ -1,0 +1,15 @@
+{
+  "name": "navhub-wordpress-theme",
+  "version": "2026.6.4",
+  "private": true,
+  "description": "Tailwind CSS build for the NavHub WordPress theme",
+  "scripts": {
+    "build": "npm run build:css",
+    "build:css": "tailwindcss -i ./resources/css/app.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./resources/css/app.css -o ./css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

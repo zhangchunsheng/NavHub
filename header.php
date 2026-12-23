@@ -14,7 +14,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo( 'charset' ); ?>">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <?php if ( is_home() || is_front_page() ) : ?>
 <title><?php bloginfo('name'); ?> | <?php bloginfo( 'description');?></title>
 <?php else : ?>
@@ -34,5 +34,5 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 <?php wp_head(); ?>
 </head> 
  <body <?php body_class('page-body '.io_get_option('theme_mode')) ?>>
-    <div class="page-container">
+    <div class="page-container min-h-screen">
       
