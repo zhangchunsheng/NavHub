@@ -64,7 +64,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }  ?>
                 $title = '';
                 $url = get_permalink();
             }else{
-                $ico = $ico ?: (io_get_option('ico_url') . format_url($link_url) . io_get_option('ico_png'));
+                $ico = $ico ?: (navhub_decode_stored_code( io_get_option('ico_url') ) . format_url($link_url) . navhub_decode_stored_code( io_get_option('ico_png') ));
             }
             ?>
             <a href="<?php echo $url ?>" target="<?php echo $blank ?>" class="xe-widget xe-conversations box2 label-info" <?php echo $tooltip . ' ' . $is_html ?> title="<?php echo $title ?>">

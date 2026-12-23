@@ -131,9 +131,9 @@ function navhub_vue_site_image( $post, $link_url ) {
         return '';
     }
 
-    return io_get_option( 'ico_url', 'https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=' )
+    return navhub_decode_stored_code( io_get_option( 'ico_url', 'https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=' ) )
         . format_url( $link_url )
-        . io_get_option( 'ico_png', '' );
+        . navhub_decode_stored_code( io_get_option( 'ico_png', '' ) );
 }
 
 /**

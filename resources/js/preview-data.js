@@ -1,6 +1,6 @@
 import groups from '../../data/ai-tools.json';
 
-const iconService = 'https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=128&url=';
+const iconService = 'https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=';
 const logoMark = new URL('../../images/logo-mark.svg', import.meta.url).href;
 
 const categories = groups.map(group => ({

@@ -62,7 +62,7 @@ include( 'templates/header-nav.php' );
                                 if ($m_thumbnail == '' && $m_link_url == '')
                                     $imgurl = get_theme_file_uri('/images/favicon.png');
                                 else
-                                    $imgurl = $m_thumbnail ? $m_thumbnail : (io_get_option('ico_url') . format_url($m_link_url) . io_get_option('ico_png'));
+                                    $imgurl = $m_thumbnail ? $m_thumbnail : (navhub_decode_stored_code( io_get_option('ico_url') ) . format_url($m_link_url) . navhub_decode_stored_code( io_get_option('ico_png') ));
                                 $sitetitle = get_the_title();
                                 ?>
                                 <div class="siteico">
