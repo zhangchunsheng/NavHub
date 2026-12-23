@@ -1,26 +1,123 @@
-<?php
+<?php 
+/*
+ * @Theme Name:NavHub
+ * @Theme URI:https://github.com/zhangchunsheng/NavHub
+ * @Author: Peter
+ * @Author URI: https://www.luomor.com/
+ * @Date: 2026-02-22 21:26:02
+ * @LastEditors: Peter
+ * @LastEditTime: 2026-04-24 00:42:32
+ * @FilePath: \NavHub\footer.php
+ * @Description: 
+ */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 $_icp = '';
-if ( io_get_option( 'icp' ) ) {
-	$_icp .= '<a class="hover:text-nav-600" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">' . esc_html( io_get_option( 'icp' ) ) . '</a>';
+if(io_get_option('icp')){
+    $_icp .= '<a href="https://beian.miit.gov.cn/" target="_blank" rel="link noopener">' . io_get_option('icp') . '</a>&nbsp;';
 }
-if ( $police_icp = io_get_option( 'police_icp' ) ) {
-	if ( preg_match( '/\d+/', $police_icp, $arr ) ) {
-		$_icp .= ' <a class="hover:text-nav-600" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=' . esc_attr( $arr[0] ) . '" target="_blank" rel="noopener">' . esc_html( $police_icp ) . '</a>';
-	}
+if ($police_icp = io_get_option('police_icp')) {
+    if (preg_match('/\d+/', $police_icp, $arr)) {
+        $_icp .= ' <a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=' . $arr[0] . '" target="_blank" class="'.$class.'" rel="noopener">' . $police_icp . '</a>&nbsp;';
+    }
 }
 ?>
-			<footer class="main-footer border-t border-slate-200 px-4 py-7 text-xs leading-6 text-slate-500 dark:border-slate-800 dark:text-slate-400 sm:px-6 lg:px-10">
-				<div class="mx-auto flex max-w-[1440px] flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
-					<span>Copyright © <?php echo date( 'Y' ); ?> <?php bloginfo( 'name' ); ?></span>
-					<?php if ( $_icp ) : ?><span><?php echo $_icp; ?></span><?php endif; ?>
-					<span>Design by <a class="font-semibold hover:text-nav-600" href="https://github.com/luomor-web/luomor-nav" target="_blank" rel="noopener">NavHub</a> · Modify by <a class="font-semibold hover:text-nav-600" href="https://github.com/zhangchunsheng/NavHub" target="_blank" rel="noopener">Peter</a></span>
-				</div>
-			</footer>
-			<a href="#" rel="go-top" class="fixed bottom-6 right-6 z-30 inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white text-nav-600 shadow-lg hover:bg-nav-600 hover:text-white dark:border-slate-700 dark:bg-slate-800 dark:text-nav-100" aria-label="<?php esc_attr_e( '返回顶部', 'i_theme' ); ?>"><i class="fa fa-angle-up text-xl" aria-hidden="true"></i></a>
-		</div>
-	</div>
+            <footer class="main-footer sticky footer-type-1">
+                <div class="go-up">
+                    <a href="#" rel="go-top">
+                        <i class="fa fa-angle-up"></i>
+                    </a>
+                </div>
+                <div class="footer-inner">
+                    <!---请保留版权说明，谢谢---->
+                    <div class="footer-text">
+                        Copyright © <?php echo date('Y') ?> <?php bloginfo('name'); ?> <?php echo $_icp ?>
+                        &nbsp;&nbsp;Design by <a href="https://github.com/luomor-web/luomor-nav" target="_blank"><strong>NavHub</strong></a>&nbsp;&nbsp;Modify by <a href="https://github.com/zhangchunsheng/NavHub" target="_blank"><strong>Peter</strong></a>
+                    </div>
+                    <!---请保留版权说明，谢谢---->
+                </div>
+            </footer>
+        </div>
+    </div>
+<?php if (is_home() || is_front_page()): ?>
+    <script type="text/javascript">
+    $(document).ready(function() {
+        setTimeout(function () { 
+            if($('a.smooth[href="'+window.location.hash+'"]')[0]){
+                $('a.smooth[href="'+window.location.hash+'"]').click();
+            } else if(window.location.hash != ''){
+                $("html, body").animate({
+                    scrollTop: $(window.location.hash).offset().top - 80
+                }, {
+                    duration: 500,
+                    easing: "swing"
+                });
+            }
+        }, 300);
+        $(document).on('click', '.has-sub', function(){
+            var _this = $(this)
+            if(!$(this).hasClass('expanded')) {
+                setTimeout(function(){
+                    _this.find('ul').attr("style","")
+                }, 300);
+            } else {
+                $('.has-sub ul').each(function(id,ele){
+                    var _that = $(this)
+                    if(_this.find('ul')[0] != ele) {
+                        setTimeout(function(){
+                            _that.attr("style","")
+                        }, 300);
+                    }
+                })
+            }
+        })
+        $('.user-info-menu .hidden-xs').click(function(){
+            if($('.sidebar-menu').hasClass('collapsed')) {
+                $('.has-sub.expanded > ul').attr("style","")
+            } else {
+                $('.has-sub.expanded > ul').show()
+            }
+        })
+        $("#main-menu li ul li").click(function() {
+            $(this).siblings('li').removeClass('active'); // 删除其他兄弟元素的样式
+            $(this).addClass('active'); // 添加当前元素的样式
+        });
+        $("a.smooth").click(function(ev) {
+            ev.preventDefault();
+            if($("#main-menu").hasClass('mobile-is-visible') != true)
+                return;
+            public_vars.$mainMenu.add(public_vars.$sidebarProfile).toggleClass('mobile-is-visible');
+            ps_destroy();
+            $("html, body").animate({
+                scrollTop: $($(this).attr("href")).offset().top - 80
+            }, {
+                duration: 500,
+                easing: "swing"
+            });
+        });
+        return false;
+    });
+
+    var href = "";
+    var pos = 0;
+    $("a.smooth").click(function(e) {
+        e.preventDefault();
+        if($("#main-menu").hasClass('mobile-is-visible') === true)
+            return;
+        $("#main-menu li").each(function() {
+            $(this).removeClass("active");
+        });
+        $(this).parent("li").addClass("active");
+        href = $(this).attr("href");
+        pos = $(href).position().top - 100;
+        $("html,body").animate({
+            scrollTop: pos
+        }, 500);
+    });
+    </script>
+<?php endif; ?>
 <?php wp_footer(); ?>
-<?php echo io_get_option( 'code_2_footer' ); ?>
+<!-- 自定义代码 -->
+<?php echo io_get_option('code_2_footer');?>
+<!-- end 自定义代码 -->
 </body>
 </html>

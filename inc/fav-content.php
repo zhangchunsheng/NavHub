@@ -1,76 +1,69 @@
-<?php
+<?php  
 /*
- * Category site queries and shared card grid.
+ * @Theme Name:NavHub
+ * @Theme URI:https://nav.luomor.com/
+ * @Author: Peter
+ * @Author URI: https://www.luomor.com/
+ * @Date: 2026-02-22 21:26:05
+ * @LastEditors: Peter
+ * @LastEditTime: 2026-06-04 21:51:29
+ * @FilePath: /NavHub/inc/fav-content.php
+ * @Description: 
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
-
-function io_card_grid_classes() {
-	$columns = io_get_option( 'columns' );
-	$map = array(
-		'col-sm-6'                          => 'sm:grid-cols-2',
-		'col-sm-4'                          => 'sm:grid-cols-2 xl:grid-cols-3',
-		'col-sm-4 col-md-3'                 => 'sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4',
-		'col-sm-4 col-md-3 col-lg-2'        => 'sm:grid-cols-2 lg:grid-cols-4 2xl:grid-cols-6',
-	);
-	return isset( $map[ $columns ] ) ? $map[ $columns ] : $map['col-sm-4 col-md-3'];
-}
-
-function fav_con( $mid, $visible ) {
-	$site_n         = io_get_option( 'site_n' );
-	$category_count = $mid->category_count;
-	$count          = $site_n;
-	if ( $site_n == 0 ) {
-		$count = min( get_option( 'posts_per_page' ), $category_count );
-	}
-	?>
-	<section class="mb-10" aria-labelledby="term-title-<?php echo esc_attr( $mid->term_id ); ?>">
-		<div class="mb-4 flex items-center justify-between gap-4">
-			<h2 id="term-title-<?php echo esc_attr( $mid->term_id ); ?>" class="flex items-center gap-3 text-xl font-semibold text-slate-800 dark:text-slate-100">
-				<span id="term-<?php echo esc_attr( $mid->term_id ); ?>" class="inline-flex h-9 w-9 scroll-mt-24 items-center justify-center rounded-xl bg-nav-50 text-nav-600 dark:bg-nav-900/60 dark:text-nav-100"><i class="fa fa-bookmark" aria-hidden="true"></i></span>
-				<?php echo esc_html( $mid->name ); ?>
-			</h2>
-			<?php if ( $visible != 2 && $site_n >= 0 && $count < $category_count ) : ?>
-				<a class="rounded-lg px-3 py-2 text-sm font-medium text-nav-600 hover:bg-nav-50 dark:text-nav-100 dark:hover:bg-nav-900/50" href="<?php echo esc_url( get_term_link( $mid, 'favorites' ) ); ?>"><?php _e( '查看全部', 'i_theme' ); ?></a>
-			<?php endif; ?>
-		</div>
-		<?php if ( $visible == 2 ) : ?>
-			<div class="rounded-2xl border border-slate-200 bg-white p-6 text-center text-sm text-slate-500 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400"><?php _e( '此分类需登陆后查看', 'i_theme' ); ?></div>
-			</section>
-			<?php return; ?>
-		<?php endif; ?>
-
-		<div class="grid grid-cols-1 gap-4 <?php echo esc_attr( io_card_grid_classes() ); ?>">
-		<?php
-		global $post;
-		$args = array(
-			'post_type'           => 'sites',
-			'ignore_sticky_posts' => 1,
-			'posts_per_page'      => $site_n,
-			'meta_key'            => '_sites_order',
-			'orderby'             => array( 'meta_value_num' => 'DESC', 'ID' => 'DESC' ),
-			'tax_query'           => array(
-				array(
-					'taxonomy' => 'favorites',
-					'field'    => 'id',
-					'terms'    => $mid->term_id,
-				),
-			),
-		);
-		$myposts = new WP_Query( $args );
-		if ( ! $myposts->have_posts() ) : ?>
-			<div class="rounded-2xl border border-dashed border-slate-300 p-6 text-center text-sm text-slate-500 dark:border-slate-700 dark:text-slate-400"><?php _e( '没有内容', 'i_theme' ); ?></div>
-		<?php else :
-			while ( $myposts->have_posts() ) :
-				$myposts->the_post();
-				$link_url    = get_post_meta( $post->ID, '_sites_link', true );
-				$default_ico = get_theme_file_uri( '/images/favicon.png' );
-				if ( io_is_visible( get_post_meta( $post->ID, '_visible', true ) ) ) {
-					include( get_theme_file_path() . '/templates/site-card.php' );
-				}
-			endwhile;
-		endif;
-		wp_reset_postdata();
-		?>
-		</div>
-	</section>
-<?php }
+function fav_con($mid, $visible) {
+      $site_n           = io_get_option('site_n');
+      $category_count   = $mid->category_count;
+      $count            = $site_n;
+      if($site_n == 0)  $count = min(get_option('posts_per_page'),$category_count);
+      ?>
+      <div class="section-heading">
+        <h4 class="text-gray"><i class="icon-io-tag" style="margin-right: 27px;" id="term-<?php echo $mid->term_id; ?>"></i><?php echo $mid->name; ?></h4>
+        <?php if($visible != 2 && $site_n >= 0 && $count < $category_count):
+          $link = esc_url( get_term_link( $mid, 'res_category' ) );
+          echo "<a class='btn-move' href='$link'>more+</a>";
+        endif; ?>
+      </div>
+      <?php
+        if($visible == 2){
+            echo '<div class="login-notice">'.__('此分类需登陆后查看','i_theme').'</div>';
+            return;
+        }
+        ?>
+        <div class="row">
+        <?php   
+          //定义$post为全局变量，这样之后的输出就不会是同一篇文章了
+          global $post;
+          //下方的posts_per_page设置最为重要
+          $args = array(
+            'post_type'           => 'sites',        //自定义文章类型，这里为sites
+            'ignore_sticky_posts' => 1,              //忽略置顶文章
+            'posts_per_page'      => $site_n,        //显示的文章数量
+            'meta_key'            => '_sites_order',
+            'orderby'             => array( 'meta_value_num' => 'DESC', 'ID' => 'DESC' ),
+            'tax_query'           => array(
+                array(
+                    'taxonomy' => 'favorites',       //分类法名称
+                    'field'    => 'id',              //根据分类法条款的什么字段查询，这里设置为ID
+                    'terms'    => $mid->term_id,     //分类法条款，输入分类的ID，多个ID使用数组：array(1,2)
+                )
+            ),
+          );
+          $myposts = new WP_Query( $args );
+          if(!$myposts->have_posts()): ?>
+          <div class="col-lg-12">
+            <div class="nothing"><?php _e('没有内容','i_theme') ?></div>
+          </div>
+          <?php
+          elseif ($myposts->have_posts()): while ($myposts->have_posts()): $myposts->the_post(); 
+            $link_url = get_post_meta($post->ID, '_sites_link', true); 
+            $default_ico = get_theme_file_uri('/images/favicon.png');
+            if(io_is_visible( get_post_meta($post->ID, '_visible', true))):
+          ?>
+            <div class="xe-card <?php echo io_get_option('columns') ?> <?php echo get_post_meta($post->ID, '_wechat_qr', true)? 'wechat':''?>">
+              <?php include( get_theme_file_path() .'/templates/site-card.php' ); ?>
+            </div>
+          <?php endif; endwhile; endif; wp_reset_postdata(); ?>
+        </div>   
+        <br /> 
+<?php } ?>

@@ -25,7 +25,6 @@ jobs:
           archive="release/NavHub-${safe_version}.zip"
 
           mkdir -p release
-          test -s css/tailwind.css
           git archive --format=zip --prefix=NavHub/ --output="${archive}" HEAD -- \
             . \
             ':(exclude).github' \
