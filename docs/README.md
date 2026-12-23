@@ -11,4 +11,6 @@ claude
 2.重新生成网站logo
 3.内容填充，从网站https://ai-bot.cn/获取内容
 4.生成readme.txt
+https://nav.luomor.com/
+headers内容写入了body中，需要放入head标签
 ```
