@@ -33,6 +33,10 @@ const activeCategory = ref(detail.value.categories?.[0]?.slug || categories.valu
 const footer = computed(() => ({ year: new Date().getFullYear(), ...props.config.footer }));
 const related = computed(() => detail.value.related || []);
 const imageFailed = ref(false);
+const onImageError = () => {
+  if (imageFailed.value) return;
+  window.setTimeout(() => { imageFailed.value = true; }, 0);
+};
 const showQr = ref(false);
 const sidebarOpen = ref(false);
 const theme = ref(props.config.themeMode === 'dark' ? 'dark' : 'light');
@@ -103,7 +107,7 @@ const navigate = (category) => {
             <article class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8 dark:border-slate-800 dark:bg-slate-900">
               <div class="lg:flex lg:items-start lg:gap-8">
                 <div class="flex h-28 w-28 shrink-0 items-center justify-center overflow-hidden rounded-[26px] border border-slate-200 bg-slate-50 p-5 sm:h-32 sm:w-32 dark:border-slate-700 dark:bg-slate-800">
-                  <img v-if="detail.image && !imageFailed" :src="detail.image" :alt="`${detail.title} 图标`" class="h-full w-full object-contain" @error="imageFailed = true">
+                  <img v-if="detail.image && !imageFailed" :src="detail.image" :alt="`${detail.title} 图标`" class="h-full w-full object-contain" @error="onImageError">
                   <span v-else class="text-4xl font-bold text-slate-400">{{ initial }}</span>
                 </div>
 

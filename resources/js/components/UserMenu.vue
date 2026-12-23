@@ -7,11 +7,10 @@ const props = defineProps({
 });
 
 const open = ref(false);
-const root = ref(null);
 
 const close = () => { open.value = false; };
 const onDocumentClick = (event) => {
-  if (open.value && root.value && !root.value.contains(event.target)) close();
+  if (open.value && !event.target.closest('.navhub-user-menu')) close();
 };
 const onEscape = (event) => {
   if (event.key === 'Escape') close();
@@ -28,7 +27,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div ref="root" class="relative flex items-center gap-2">
+  <div class="navhub-user-menu relative flex items-center gap-2">
     <template v-if="!props.user.loggedIn">
       <a
         v-if="props.user.registrationUrl"

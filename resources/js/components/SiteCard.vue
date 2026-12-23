@@ -9,6 +9,10 @@ const props = defineProps({
 });
 
 const imageFailed = ref(false);
+const onImageError = () => {
+  if (imageFailed.value) return;
+  window.setTimeout(() => { imageFailed.value = true; }, 0);
+};
 const showImage = computed(() => props.site.image && !imageFailed.value);
 const href = computed(() => props.detailsPage && props.site.permalink ? props.site.permalink : props.site.url);
 const isExternal = computed(() => !(props.detailsPage && props.site.permalink));
@@ -29,7 +33,7 @@ const initial = computed(() => (props.site.title || '?').trim().slice(0, 1).toUp
         :alt="`${props.site.title} 图标`"
         class="h-full w-full object-cover"
         :loading="props.lazyload ? 'lazy' : 'eager'"
-        @error="imageFailed = true"
+        @error="onImageError"
       >
       <span v-else>{{ initial }}</span>
     </div>

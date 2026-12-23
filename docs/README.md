@@ -26,4 +26,16 @@ https://nav.luomor.com/sites/71.html/
 <a href="https://www.luomor.com/wordpress-version-navhub/" target="_blank"><img src="https://nav.luomor.com/wp-content/themes/NavHub-2026.06.04/screenshot.png" alt="广告也精彩" /></a>
 https://t3.gstatic.cn/faviconV2?client=SOCIAL&#038;type=FAVICON&#038;fallback_opts=TYPE,SIZE,URL&#038;size=128&#038;url=https://www.anthropic.com/claude-code
 默认icon太模糊了
+https://nav.luomor.com/sites/71.html/
+app.C9oEUXhC.js?ver=1798049350:1 Uncaught (in promise) TypeError: Cannot read properties of null (reading 'refs')
+    at eu (app.C9oEUXhC.js?ver=1798049350:1:32649)
+    at v (app.C9oEUXhC.js?ver=1798049350:1:47588)
+    at _t.s [as fn] (app.C9oEUXhC.js?ver=1798049350:1:52273)
+    at _t.run (app.C9oEUXhC.js?ver=1798049350:1:6116)
+    at ce (app.C9oEUXhC.js?ver=1798049350:1:52630)
+    at oe (app.C9oEUXhC.js?ver=1798049350:1:51144)
+    at ae (app.C9oEUXhC.js?ver=1798049350:1:50916)
+    at v (app.C9oEUXhC.js?ver=1798049350:1:47508)
+    at te (app.C9oEUXhC.js?ver=1798049350:1:49184)
+    at E (app.C9oEUXhC.js?ver=1798049350:1:48394)
 ```
