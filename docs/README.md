@@ -11,4 +11,8 @@ claude
 2.重新生成网站logo
 3.内容填充，从网站https://ai-bot.cn/获取内容更新
 4.生成readme.txt
+https://nav.luomor.com/
+网站是多站点
+head中的代码被转义了&#60;script async src=&#34;https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js
+后端管理，菜单样式等和wordpress保持一致
 ```

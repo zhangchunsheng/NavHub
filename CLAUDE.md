@@ -58,11 +58,11 @@ wp navhub seed --update
 - `inc/register.php` 在首页存在编译产物时只加载 Vue 资源；缺失时回退到原 PHP 首页。其他模板仍加载原 CSS/JS。
 - `index.php` 提供 Vue 挂载点和无 JavaScript 提示。`header.php` / `footer.php` 根据首页模式调整页面容器。
 - 登录与退出完全使用 WordPress 会话；不要把 Cookie、密码或私密选项写入前端数据。
-- `inc/inc.php` 中的 `modify_head_js()` 在 `wp_head` 输出管理员自定义代码；纯 JavaScript 自动包裹 `<script>`，完整 `<script>` 标签保持原样。
+- `inc/inc.php` 中的 `modify_head_js()` 在 `wp_head` 输出管理员自定义代码；纯 JavaScript 自动包裹 `<script>`，完整 `<script>` 标签保持原样。`navhub_decode_stored_code()` 兼容已实体编码的旧选项；多站点仅超级管理员可修改原始 head/footer 代码，单站点要求 `unfiltered_html`。
 
 ## 内容模型与后台
 
-Codestar Framework 位于 `inc/frame/`。主题配置在 `inc/frame/config/`，全局选项通过 `io_get_option()` 读取。
+Codestar Framework 位于 `inc/frame/`。主题配置在 `inc/frame/config/`，全局选项通过 `io_get_option()` 读取。`css/admin.css` 只用于 Codestar 字段布局，配色与 WordPress 原生后台一致；不要用主题样式覆盖 `#wpadminbar`、`#adminmenu`、`.wp-core-ui`、`.widefat` 等核心后台组件。
 
 `inc/post-type.php` 注册 `sites`、`bulletin` 和层级分类法 `favorites`。分类最多两级，父级分类不直接添加网址。共享元数据：
 

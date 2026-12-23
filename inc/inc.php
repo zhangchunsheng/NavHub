@@ -404,14 +404,41 @@ function modify_css(){
 		echo "<style>" . $css . "</style>";
 	}
 }
+/**
+ * Decode legacy option values that were entity-encoded before storage.
+ */
+function navhub_decode_stored_code( $code ) {
+	return html_entity_decode( (string) $code, ENT_QUOTES | ENT_HTML5, get_bloginfo( 'charset' ) );
+}
+
+/**
+ * Multisite only allows super admins to store unfiltered JavaScript.
+ */
+function navhub_can_edit_raw_code() {
+	return is_multisite() ? is_super_admin() : current_user_can( 'unfiltered_html' );
+}
+
+/**
+ * Preserve existing code when a user without raw-code permission saves settings.
+ */
+function navhub_sanitize_code_option( $value, $field ) {
+	if ( navhub_can_edit_raw_code() ) {
+		return navhub_decode_stored_code( $value );
+	}
+
+	$option_name = isset( $field['id'] ) ? $field['id'] : '';
+	return $option_name ? io_get_option( $option_name, '' ) : '';
+}
+add_filter( 'cs_sanitize_navhub_code', 'navhub_sanitize_code_option', 10, 2 );
+
 function modify_head_js(){
-	$js = trim( (string) io_get_option( 'code_head_js', '' ) );
+	$js = trim( navhub_decode_stored_code( io_get_option( 'code_head_js', '' ) ) );
 	if ( '' === $js ) {
 		return;
 	}
 
 	// Administrators may enter either bare JavaScript or complete script elements.
-	if ( false === stripos( $js, '<script' ) ) {
+	if ( ! preg_match( '/<script\b[^>]*>/i', $js ) ) {
 		$js = '<script type="text/javascript">' . $js . '</script>';
 	}
 

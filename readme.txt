@@ -117,7 +117,9 @@ assets/dist 需要纳入版本控制和发布包。WordPress 通过 inc/vue-app.
 
     <script src="https://example.com/script.js" defer></script>
 
-该功能用于管理员自定义代码，不会转义或执行访客提交的内容。footer 自定义代码仍通过原底部设置输出。
+该功能用于管理员自定义代码，不会执行访客提交的内容。旧版本已保存为 &#60;、&#34; 等 HTML 实体的代码会在输出时自动解码，通常不需要重新粘贴。
+
+多站点仅超级管理员可以新增或修改 head/footer 原始代码；单站点需要 unfiltered_html 权限。权限不足的账号保存其他主题设置时会保留原代码，不会清空，也不能注入脚本。footer 自定义代码使用相同的实体兼容处理。
 
 七、新版 Logo
 ------------
@@ -152,7 +154,7 @@ Vue 首页使用方形标志和动态站点名称，因此仍可在后台替换 
 - inc/seed.php：WP-CLI 内容导入命令。
 - inc/inc.php：全局 WordPress 钩子及 head 自定义代码。
 - index.php：Vue 首页挂载点和原 PHP 回退。
-- css/admin.css：WordPress 与 Codestar 后台样式。
+- css/admin.css：仅调整 Codestar 字段布局，采用 WordPress 原生后台配色；不覆盖核心菜单、顶栏、按钮、表格和通知样式。
 - .github/workflows/release.yml：标签发布工作流。
 
 十、安全说明

@@ -316,8 +316,9 @@ $options[] = array(
         array(
             'id' => 'code_head_js',
             'type' => 'wysiwyg',
+            'sanitize' => 'navhub_code',
             'title' => 'head自定义 js 代码',
-            'desc' => '通过 wp_head 输出在 &lt;head&gt; 内；纯 JavaScript 会自动添加 script 标签',
+            'desc' => '通过 wp_head 输出在 &lt;head&gt; 内；纯 JavaScript 会自动添加 script 标签。多站点仅超级管理员可修改',
             'after'    => '<p class="cs-text-muted">'.__('出现在网站头部 &lt;/head&gt; 前','io_setting').'</p>',
             'settings' => array(
                 'textarea_rows' => 5,
@@ -328,6 +329,7 @@ $options[] = array(
         array(
             'id' => 'code_2_footer',
             'type' => 'wysiwyg',
+            'sanitize' => 'navhub_code',
             'title' => 'footer自定义 js 代码',
             'desc' => '显示在网站底部',
             'after'    => '<p class="cs-text-muted">'.__('出现在网站底部 body 前，主要用于站长统计代码...</p>','io_setting'),
