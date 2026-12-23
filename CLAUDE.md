@@ -1,62 +1,62 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+本文件用于指导 Claude Code（claude.ai/code）在此代码仓库中工作。
 
-## Project overview
+## 项目概述
 
-NavHub is a classic, server-rendered WordPress navigation theme. It uses PHP templates, jQuery, Bootstrap, Font Awesome, and vendored JavaScript/CSS assets. There is no compilation or dependency-install step; edit `css/nav.css` and the readable portions of `js/app.js` directly. The first line of `js/app.js` is bundled perfect-scrollbar code, not theme logic.
+NavHub 是一个传统的、由服务端渲染的 WordPress 导航主题，使用 PHP 模板、jQuery、Bootstrap、Font Awesome 以及随仓库附带的 JavaScript/CSS 静态资源。项目没有编译或依赖安装步骤，可直接修改 `css/nav.css` 和 `js/app.js` 中的可读代码。`js/app.js` 第一行是打包后的 perfect-scrollbar 代码，并非主题业务逻辑。
 
-The current theme metadata in `style.css` declares WordPress 6.0+ (tested up to 6.6) and PHP 5.6+. Pretty permalinks are required.
+`style.css` 中的当前主题元数据声明支持 WordPress 6.0+（已测试至 6.6）和 PHP 5.6+，同时要求启用固定链接。
 
-## Development and validation
+## 开发与验证
 
-Install or symlink this directory as `wp-content/themes/navhub` in a WordPress installation, then activate the **NavHub** theme. The repository cannot run as a standalone PHP application. After activation, and after changing rewrite rules, visit **Settings → Permalinks → Save Changes** in WordPress to flush rewrites.
+将此目录安装或软链接到 WordPress 的 `wp-content/themes/navhub`，然后启用 **NavHub** 主题。本仓库不能作为独立的 PHP 应用运行。启用主题后，以及修改重写规则后，需要在 WordPress 后台进入 **设置 → 固定链接 → 保存更改**，以刷新重写规则。
 
 ```bash
-# Syntax-check one PHP file
+# 检查单个 PHP 文件的语法
 php -l functions.php
 
-# Syntax-check all PHP files in the theme
+# 检查主题中所有 PHP 文件的语法
 find . -type f -name '*.php' -print0 | xargs -0 -n1 php -l
 ```
 
-There is no configured build, lint framework, automated test suite, or single-test command. Functional changes need verification in a WordPress installation. Content for manual testing is managed under the **网址** post type; navigation categories should have at most two levels, and parent categories should not contain sites. Use a page with the **投稿模板** template to test visitor submissions.
+项目未配置构建流程、代码规范检查框架、自动化测试套件或单个测试的运行命令。功能性修改需要在 WordPress 环境中验证。手动测试所需内容通过 **网址** 文章类型管理；导航分类最多两级，且父级分类不应添加网址。测试访客投稿时，请使用应用了 **投稿模板** 的页面。
 
-## Architecture
+## 代码架构
 
-### Bootstrap and global behavior
+### 启动流程与全局行为
 
-- `functions.php` loads `inc/inc.php`, which is the main composition point for the theme.
-- `inc/inc.php` loads the bundled Codestar framework, asset registration, content types, homepage queries, and AJAX handlers. It also contains global WordPress hooks, search customization, visibility helpers, thumbnail/favicon helpers, and the custom `/go/` route.
-- `inc/register.php` registers all front-end assets, replaces WordPress jQuery with the bundled jQuery 3.7.1, and exposes `theme.ajaxurl` to JavaScript. Theme options control optional lazy loading.
+- `functions.php` 加载 `inc/inc.php`，后者是主题的核心加载入口。
+- `inc/inc.php` 加载内置的 Codestar 框架、静态资源注册、内容类型、首页查询和 AJAX 处理器；还包含 WordPress 全局钩子、搜索定制、可见性辅助函数、缩略图/favicon 辅助函数以及自定义 `/go/` 路由。
+- `inc/register.php` 注册所有前端资源，将 WordPress 自带的 jQuery 替换为内置的 jQuery 3.7.1，并向 JavaScript 暴露 `theme.ajaxurl`。主题选项控制是否启用懒加载。
 
-### Configuration and content model
+### 配置与内容模型
 
-Codestar Framework 1.0.2 is vendored under `inc/frame/`; it is initialized on WordPress's `init` hook. Theme-specific configuration belongs in:
+Codestar Framework 1.0.2 随仓库存放在 `inc/frame/` 中，通过 WordPress 的 `init` 钩子初始化。主题相关配置位于：
 
-- `inc/frame/config/framework.config.php`: global theme settings, stored in the `_navhub_options` WordPress option and read through `io_get_option()`.
-- `inc/frame/config/metabox.config.php`: fields for individual navigation sites.
-- `inc/frame/config/taxonomy.config.php`: icon, ordering, and visibility fields for navigation categories.
+- `inc/frame/config/framework.config.php`：全局主题设置，保存在 WordPress 的 `_navhub_options` 选项中，通过 `io_get_option()` 读取。
+- `inc/frame/config/metabox.config.php`：单个导航网址的字段。
+- `inc/frame/config/taxonomy.config.php`：导航分类的图标、排序和可见性字段。
 
-`inc/post-type.php` registers the `sites` and `bulletin` post types and the hierarchical `favorites` taxonomy for sites. Important metadata contracts shared by admin fields, queries, and templates are:
+`inc/post-type.php` 注册 `sites` 和 `bulletin` 文章类型，以及供网址使用的层级分类法 `favorites`。后台字段、查询和模板共同依赖以下重要的元数据约定：
 
-- Sites: `_sites_link`, `_sites_sescribe`, `_sites_order`, `_thumbnail`, `_wechat_qr`, and `_visible`.
-- Categories: `_term_order`, `_term_ico`, and `_view_user`.
+- 网址：`_sites_link`、`_sites_sescribe`、`_sites_order`、`_thumbnail`、`_wechat_qr` 和 `_visible`。
+- 分类：`_term_order`、`_term_ico` 和 `_view_user`。
 
-Sites and categories sort by their numeric order values in descending order. Visibility checks go through `io_is_visible()`; preserve its distinction between public, logged-in, and administrator-only content when adding queries or templates.
+网址和分类均按数值型排序字段降序排列。可见性统一通过 `io_is_visible()` 检查；新增查询或模板时，需保留公开、登录用户可见和管理员可见之间的区别。
 
-### Rendering flow and template coupling
+### 渲染流程与模板耦合
 
-- `templates/header-nav.php` builds the sidebar and assigns the top-level `$categories` array. `index.php` subsequently reuses that variable, so include order matters.
-- The homepage calls `fav_con()` from `inc/fav-content.php` for each visible category. That function performs a `WP_Query` ordered by `_sites_order` and renders `templates/site-card.php`.
-- `templates/site-card.php` is also used by taxonomy, search, and single-site related-content templates. It expects its caller to provide the current `$post`, `$link_url`, and `$default_ico`; it is not an independent template with its own query.
-- Site cards can open either `single-sites.php` or the external URL. Optional internal redirection uses `/go/?url=<base64-encoded-url>`. Missing custom icons fall back to the configured remote favicon service.
-- `taxonomy-favorites.php` handles category pages, while `search.php` shares the site-card renderer. Search hooks in `inc/inc.php` include both posts and sites and extend matching to post metadata.
+- `templates/header-nav.php` 构建侧边栏并赋值顶级分类数组 `$categories`。`index.php` 随后会复用该变量，因此模板的包含顺序不能随意调整。
+- 首页针对每个可见分类调用 `inc/fav-content.php` 中的 `fav_con()`。该函数按 `_sites_order` 排序执行 `WP_Query`，并渲染 `templates/site-card.php`。
+- 分类页、搜索页和网址详情页的相关内容模板也会使用 `templates/site-card.php`。该模板依赖调用方提供当前的 `$post`、`$link_url` 和 `$default_ico`，并不是拥有独立查询的模板。
+- 网址卡片可以打开 `single-sites.php` 详情页，也可以直接打开外部网址。可选的内链跳转使用 `/go/?url=<base64-encoded-url>`。未设置自定义图标时，会回退到配置的远程 favicon 服务。
+- `taxonomy-favorites.php` 处理分类页，`search.php` 复用网址卡片模板。`inc/inc.php` 中的搜索钩子同时查询文章和网址，并将匹配范围扩展到文章元数据。
 
-Custom rewrites map site detail URLs to `/sites/<ID>.html` and the redirect page to `/go/`. The `/go/` route is dispatched through `custom_page` in `inc/inc.php` to `go.php`.
+自定义重写规则将网址详情页映射为 `/sites/<ID>.html`，将跳转页映射为 `/go/`。`/go/` 路由由 `inc/inc.php` 通过 `custom_page` 分发至 `go.php`。
 
-### Visitor submissions and AJAX
+### 访客投稿与 AJAX
 
-`template-contribute.php` contains both the submission form and its inline jQuery. It posts to WordPress `admin-ajax.php` using `theme.ajaxurl` and the actions `contribute_post`, `img_upload`, and `img_remove`. The active handlers are in `inc/ajax.php`; successful submissions become pending `sites` posts with the metadata listed above. `inc/contribute-ajax.php` and `inc/img-upload.php` are deprecated standalone implementations—update `inc/ajax.php` instead of those copies.
+`template-contribute.php` 同时包含投稿表单和内联 jQuery。表单通过 `theme.ajaxurl` 向 WordPress 的 `admin-ajax.php` 发送请求，使用 `contribute_post`、`img_upload` 和 `img_remove` 这三个 action。当前生效的处理器位于 `inc/ajax.php`；投稿成功后会生成待审核的 `sites` 文章，并写入上述元数据。`inc/contribute-ajax.php` 和 `inc/img-upload.php` 是已弃用的独立实现，应修改 `inc/ajax.php`，不要修改这些旧副本。
 
-Translations use the `i_theme` text domain and files under `languages/` (theme settings also use `io_setting` in some places).
+翻译使用 `i_theme` 文本域及 `languages/` 目录下的文件，部分主题设置还使用 `io_setting` 文本域。
