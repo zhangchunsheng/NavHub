@@ -408,7 +408,10 @@ function modify_css(){
  * Decode legacy option values that were entity-encoded before storage.
  */
 function navhub_decode_stored_code( $code ) {
-	return html_entity_decode( (string) $code, ENT_QUOTES | ENT_HTML5, get_bloginfo( 'charset' ) );
+	$decoded = html_entity_decode( (string) $code, ENT_QUOTES | ENT_HTML5, get_bloginfo( 'charset' ) );
+
+	// PHP does not decode carriage-return numeric entities used by some editors.
+	return preg_replace( '/&#(?:0*13|x0*D);/i', "\r", $decoded );
 }
 
 /**

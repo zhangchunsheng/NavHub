@@ -32,6 +32,7 @@ class NavHub_Seed_Command {
      *
      * On multisite, WP-CLI's global --url parameter selects the target blog.
      * Each blog is seeded independently; no network-wide changes are made.
+     * Do not use --skip-themes: this command and its content types belong to the theme.
      *
      * @param array $args       Positional arguments.
      * @param array $assoc_args Associative arguments.

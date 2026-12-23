@@ -1,0 +1,1 @@
+Uncaught SyntaxError: Unexpected token '&' (at 4.html/:37:290)     

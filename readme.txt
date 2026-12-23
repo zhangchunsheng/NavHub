@@ -63,6 +63,14 @@ seed 支持多站点，但按单个博客执行。命令只写入当前选中的
 
 --url 是 WP-CLI 的全局参数，请填写目标站点的完整首页地址。主题需要在目标站点启用，或已在整个网络启用。
 
+不要使用 --skip-themes：navhub seed 由 NavHub 主题注册，并依赖主题注册的 sites 和 favorites 内容类型。跳过主题会导致命令及其运行环境不可用。
+
+如果只需要排除插件冲突，可以保留主题并跳过插件：
+
+    wp navhub seed --url=https://nav.luomor.com/ --skip-plugins
+
+如果仍存在 add_action() 未定义等启动错误，请检查 wp-cli.yml、wp-config.php 或自定义 WP-CLI 启动文件是否在 WordPress 初始化前直接 require 了主题 functions.php、inc/inc.php 或其他钩子代码。这类启动问题不是 seed 数据导入逻辑导致的。
+
 如需逐站导入，可以遍历站点列表：
 
     for url in $(wp site list --field=url); do
