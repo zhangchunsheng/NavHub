@@ -17,7 +17,7 @@ class NavHub_Seed_Command {
     /**
      * Create missing demo categories and sites.
      *
-     * Existing sites with the same title are skipped by default.
+     * Existing sites with the same destination URL or title are skipped by default.
      *
      * ## OPTIONS
      *
@@ -81,7 +81,7 @@ class NavHub_Seed_Command {
             }
 
             foreach ( $group['sites'] as $site ) {
-                $post_id = $this->find_site_by_title( $site['title'] );
+                $post_id = $this->find_site( $site );
 
                 if ( $post_id && ! $update ) {
                     $counts['sites']['skipped']++;
@@ -149,25 +149,36 @@ class NavHub_Seed_Command {
     }
 
     /**
-     * Find a site by its exact title.
+     * Find a site by its destination URL, falling back to its exact title.
      *
-     * @param string $title Site title.
+     * @param array $site Site data.
      * @return int Post ID, or 0 when not found.
      */
-    private function find_site_by_title( $title ) {
-        $query = new WP_Query(
-            array(
-                'post_type'              => 'sites',
-                'post_status'            => 'any',
-                'title'                  => $title,
-                'posts_per_page'         => 1,
-                'fields'                 => 'ids',
-                'no_found_rows'          => true,
-                'update_post_meta_cache' => false,
-                'update_post_term_cache' => false,
-            )
+    private function find_site( $site ) {
+        $args = array(
+            'post_type'              => 'sites',
+            'post_status'            => 'any',
+            'posts_per_page'         => 1,
+            'fields'                 => 'ids',
+            'no_found_rows'          => true,
+            'update_post_meta_cache' => false,
+            'update_post_term_cache' => false,
         );
 
+        $url_query = array_merge(
+            $args,
+            array(
+                'meta_key'   => '_sites_link',
+                'meta_value' => $site['url'],
+            )
+        );
+        $query = new WP_Query( $url_query );
+        if ( ! empty( $query->posts ) ) {
+            return (int) $query->posts[0];
+        }
+
+        $args['title'] = $site['title'];
+        $query         = new WP_Query( $args );
         if ( empty( $query->posts ) ) {
             return 0;
         }
