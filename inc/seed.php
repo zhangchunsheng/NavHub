@@ -123,6 +123,11 @@ class NavHub_Seed_Command {
                     $this->check_error( $result, sprintf( 'Unable to save site meta %s for %s', $key, $site['title'] ) );
                 }
 
+                if ( ! empty( $site['image'] ) ) {
+                    $result = update_post_meta( $post_id, '_thumbnail', esc_url_raw( $site['image'] ) );
+                    $this->check_error( $result, sprintf( 'Unable to save site image for %s', $site['title'] ) );
+                }
+
                 $result = wp_set_post_terms( $post_id, array( $term_id ), 'favorites' );
                 $this->check_error( $result, sprintf( 'Unable to assign category for %s', $site['title'] ) );
                 if ( false === $result ) {

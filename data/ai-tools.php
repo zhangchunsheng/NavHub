@@ -1,9 +1,9 @@
 <?php
 /**
- * Load curated AI tools for the NavHub content seed command.
+ * Load curated navigation sites for the NavHub content seed command.
  *
- * Source: https://ai-bot.cn/ (public navigation data reviewed on 2026-12-23).
- * Descriptions are rewritten for NavHub and tracking parameters are removed.
+ * Source: https://nav-web.luomor.com/ (public navigation data reviewed on 2026-12-24).
+ * Titles, links, descriptions, categories and image URLs are preserved.
  *
  * @package NavHub
  */

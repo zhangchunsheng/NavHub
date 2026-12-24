@@ -14,7 +14,7 @@ NavHub 是一个 WordPress 网址导航主题。首页和网址详情页使用 V
 # 安装前端依赖
 npm ci
 
-# 启动包含 64 个示例工具的独立开发预览
+# 启动包含 218 个示例网站的独立开发预览
 npm run dev
 
 # 构建 WordPress 资源和独立生产预览
@@ -32,7 +32,7 @@ php -l inc/vue-app.php
 # 检查全部 PHP 文件
 find . -type f -name '*.php' -not -path './node_modules/*' -print0 | xargs -0 -n1 php -l
 
-# 导入 8 个分类、64 个 AI 工具；默认跳过已有内容
+# 导入 39 个分类、218 个网址；默认跳过已有内容
 wp navhub seed
 
 # 覆盖匹配内容，执行前需要备份数据库

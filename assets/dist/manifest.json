@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "app.3APvmnrV.js",
+    "file": "app.WTg3d2X7.js",
     "name": "preview",
     "src": "index.html",
     "isEntry": true,
@@ -9,7 +9,7 @@
     ]
   },
   "resources/js/SiteDetailApp.vue": {
-    "file": "chunks/SiteDetailApp.RL94Qyif.js",
+    "file": "chunks/SiteDetailApp.C2K4R2Qn.js",
     "name": "SiteDetailApp",
     "src": "resources/js/SiteDetailApp.vue",
     "isDynamicEntry": true,
@@ -18,7 +18,7 @@
     ]
   },
   "resources/js/main.js": {
-    "file": "app.CvYG8Bjg.js",
+    "file": "app.CLiCk1b3.js",
     "name": "app",
     "src": "resources/js/main.js",
     "isEntry": true,
@@ -27,11 +27,11 @@
       "resources/js/SiteDetailApp.vue"
     ],
     "css": [
-      "app.B2O5Ol4C.css"
+      "app.DvVNDlla.css"
     ]
   },
   "resources/js/preview-data.js": {
-    "file": "chunks/preview-data.D2e4k1Y_.js",
+    "file": "chunks/preview-data.Bf2Dew4l.js",
     "name": "preview-data",
     "src": "resources/js/preview-data.js",
     "isDynamicEntry": true

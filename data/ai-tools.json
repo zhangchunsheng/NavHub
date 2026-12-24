@@ -9,56 +9,64 @@
         "title": "ChatGPT",
         "url": "https://chatgpt.com/",
         "description": "对话、写作、编程与多模态任务助手",
-        "source": "https://ai-bot.cn/sites/30.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fchatgpt.com%2F",
         "order": 100
       },
       {
         "title": "Claude",
         "url": "https://claude.ai/",
         "description": "擅长长文本分析、写作与编程的 AI 助手",
-        "source": "https://ai-bot.cn/sites/460.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fclaude.ai%2F",
         "order": 90
       },
       {
         "title": "Gemini",
         "url": "https://gemini.google.com/",
         "description": "Google 的多模态模型与智能助手",
-        "source": "https://ai-bot.cn/sites/736.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgemini.google.com%2F",
         "order": 80
       },
       {
         "title": "DeepSeek",
         "url": "https://chat.deepseek.com/",
         "description": "支持深度思考与联网应用的国产 AI 助手",
-        "source": "https://ai-bot.cn/sites/54501.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fchat.deepseek.com%2F",
         "order": 70
       },
       {
         "title": "豆包",
         "url": "https://www.doubao.com/chat/",
         "description": "字节跳动推出的对话与内容创作助手",
-        "source": "https://ai-bot.cn/sites/4189.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.doubao.com%2Fchat%2F",
         "order": 60
       },
       {
         "title": "Kimi智能助手",
         "url": "https://www.kimi.com/",
         "description": "面向长文档阅读、搜索和办公的 AI 助手",
-        "source": "https://ai-bot.cn/sites/53747.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.kimi.com%2F",
         "order": 50
       },
       {
         "title": "腾讯元宝",
         "url": "https://yuanbao.tencent.com/",
         "description": "连接腾讯生态的 AI 搜索与办公助手",
-        "source": "https://ai-bot.cn/sites/12946.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fyuanbao.tencent.com%2F",
         "order": 40
       },
       {
         "title": "智谱清言",
         "url": "https://chatglm.cn/",
         "description": "智谱推出的通用对话与智能体平台",
-        "source": "https://ai-bot.cn/sites/2005.html",
+        "source": "https://nav-web.luomor.com/#site-ai-chat-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fchatglm.cn%2F",
         "order": 30
       }
     ]
@@ -73,56 +81,64 @@
         "title": "笔灵AI写作",
         "url": "https://ibiling.cn/",
         "description": "覆盖论文、公文和营销文案的写作模板库",
-        "source": "https://ibiling.cn/?from=ai-bot",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fibiling.cn%2F",
         "order": 100
       },
       {
         "title": "光速写作",
         "url": "https://www.guangsuxie.com/static/college-write-web/home",
         "description": "面向学习与办公场景的中英文写作助手",
-        "source": "https://ai-bot.cn/sites/7244.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.guangsuxie.com%2Fstatic%2Fcollege-write-web%2Fhome",
         "order": 90
       },
       {
         "title": "小鱼AI写作",
         "url": "https://www.xiaoyuxiezuo.com/",
         "description": "提供多类模板的内容生成与改写工具",
-        "source": "https://ai-bot.cn/sites/18646.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.xiaoyuxiezuo.com%2F",
         "order": 80
       },
       {
         "title": "新华妙笔",
         "url": "https://miaobi.xinhuaskl.com/",
         "description": "面向公文和规范文本的 AI 写作平台",
-        "source": "https://ai-bot.cn/sites/6498.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fmiaobi.xinhuaskl.com%2F",
         "order": 70
       },
       {
         "title": "墨问",
         "url": "https://mowen.cn/",
         "description": "结合笔记、知识整理与 AI 创作的工具",
-        "source": "https://ai-bot.cn/sites/62793.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fmowen.cn%2F",
         "order": 60
       },
       {
         "title": "蛙蛙写作",
         "url": "https://www.wawawriter.com/",
         "description": "支持小说构思、续写和长篇内容创作",
-        "source": "https://ai-bot.cn/sites/8204.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.wawawriter.com%2F",
         "order": 50
       },
       {
         "title": "FeelFish",
         "url": "https://www.feelfish.com/",
         "description": "为小说作者设计的桌面端 AI 写作软件",
-        "source": "https://ai-bot.cn/sites/66997.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.feelfish.com%2F",
         "order": 40
       },
       {
         "title": "马良写作",
         "url": "https://maliangwriter.com/",
         "description": "面向长篇小说的 Agent 写作与工作流平台",
-        "source": "https://ai-bot.cn/sites/92547.html",
+        "source": "https://nav-web.luomor.com/#site-ai-writing-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fmaliangwriter.com%2F",
         "order": 30
       }
     ]
@@ -137,56 +153,64 @@
         "title": "Midjourney",
         "url": "https://www.midjourney.com/",
         "description": "通过提示词创作插画、摄影与概念图像",
-        "source": "https://ai-bot.cn/sites/56.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.midjourney.com%2F",
         "order": 100
       },
       {
         "title": "即梦",
         "url": "https://jimeng.jianying.com/",
         "description": "剪映团队推出的图像与视频创作平台",
-        "source": "https://ai-bot.cn/sites/17772.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fjimeng.jianying.com%2F",
         "order": 90
       },
       {
         "title": "稿定AI",
         "url": "https://www.gaoding.art/",
         "description": "集成绘图、抠图和电商设计的创作工具",
-        "source": "https://www.gaoding.art/utms/9f9e3162fb274b11810089a93ea547f1",
+        "source": "https://nav-web.luomor.com/#site-ai-image-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.gaoding.art%2F",
         "order": 80
       },
       {
         "title": "Civitai",
         "url": "https://civitai.com/",
         "description": "分享图像模型、LoRA 与作品的创作者社区",
-        "source": "https://ai-bot.cn/sites/6297.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fcivitai.com%2F",
         "order": 70
       },
       {
         "title": "RunningHub",
         "url": "https://www.runninghub.cn/",
         "description": "在云端运行 ComfyUI 工作流与图像模型",
-        "source": "https://ai-bot.cn/sites/56061.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.runninghub.cn%2F",
         "order": 60
       },
       {
         "title": "美图设计室",
         "url": "https://www.designkit.cn/",
         "description": "适合电商海报、商品图与视觉营销设计",
-        "source": "https://ai-bot.cn/sites/2400.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.designkit.cn%2F",
         "order": 50
       },
       {
         "title": "insMind",
         "url": "https://www.insmind.com/",
         "description": "提供商品图生成、背景替换和图像增强",
-        "source": "https://ai-bot.cn/sites/60138.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.insmind.com%2F",
         "order": 40
       },
       {
         "title": "可灵AI",
         "url": "https://app.klingai.com/cn/",
         "description": "支持图像生成及图生视频的创作平台",
-        "source": "https://ai-bot.cn/sites/13002.html",
+        "source": "https://nav-web.luomor.com/#site-ai-image-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapp.klingai.com%2Fcn%2F",
         "order": 30
       }
     ]
@@ -201,56 +225,64 @@
         "title": "即梦AI",
         "url": "https://jimeng.jianying.com/ai-tool/home/",
         "description": "一站式图像、视频与数字人创作平台",
-        "source": "https://ai-bot.cn/sites/17772.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fjimeng.jianying.com%2Fai-tool%2Fhome%2F",
         "order": 100
       },
       {
         "title": "可灵AI",
         "url": "https://kling.kuaishou.com/",
         "description": "快手推出的文本与图像视频生成工具",
-        "source": "https://ai-bot.cn/sites/13186.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fkling.kuaishou.com%2F",
         "order": 90
       },
       {
         "title": "Pollo AI",
         "url": "https://pollo.ai/",
         "description": "聚合多种视频模型的在线创作平台",
-        "source": "https://ai-bot.cn/sites/70438.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fpollo.ai%2F",
         "order": 80
       },
       {
         "title": "Klap",
         "url": "https://klap.app/",
         "description": "将长视频自动剪辑为竖屏短视频",
-        "source": "https://ai-bot.cn/sites/89862.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fklap.app%2F",
         "order": 70
       },
       {
         "title": "Higgsfield",
         "url": "https://higgsfield.ai/",
         "description": "侧重镜头运动与视觉控制的视频生成平台",
-        "source": "https://ai-bot.cn/sites/59035.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fhiggsfield.ai%2F",
         "order": 60
       },
       {
         "title": "StarCut",
         "url": "https://starcut.art/",
         "description": "利用 AI Agent 辅助视频剪辑与内容生产",
-        "source": "https://ai-bot.cn/sites/92480.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fstarcut.art%2F",
         "order": 50
       },
       {
         "title": "TapNow",
         "url": "https://www.tapnow.ai/",
         "description": "面向创意团队的 AI 视频生成与编辑工具",
-        "source": "https://ai-bot.cn/sites/66332.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.tapnow.ai%2F",
         "order": 40
       },
       {
         "title": "Fotor",
         "url": "https://www.fotor.com/",
         "description": "集成图像处理、视频制作和设计功能",
-        "source": "https://ai-bot.cn/sites/89495.html",
+        "source": "https://nav-web.luomor.com/#site-ai-video-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.fotor.com%2F",
         "order": 30
       }
     ]
@@ -265,56 +297,64 @@
         "title": "办公小浣熊",
         "url": "https://xiaohuanxiong.com/work/home",
         "description": "处理文档、数据分析和办公任务的智能体",
-        "source": "https://ai-bot.cn/sites/8516.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fxiaohuanxiong.com%2Fwork%2Fhome",
         "order": 100
       },
       {
         "title": "AiPPT",
         "url": "https://www.aippt.cn/",
         "description": "根据主题或文档快速生成演示文稿",
-        "source": "https://www.aippt.cn/?utm_type=Navweb&utm_source=ai-bot&utm_page=aippt&utm_plan=ppt&utm_unit=AIPPT&utm_keyword=50608",
+        "source": "https://nav-web.luomor.com/#site-ai-office-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.aippt.cn%2F",
         "order": 90
       },
       {
         "title": "博思AIPPT",
         "url": "https://pptgo.cn/",
         "description": "支持大纲生成、排版和在线演示的 PPT 工具",
-        "source": "https://ai-bot.cn/sites/13808.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fpptgo.cn%2F",
         "order": 80
       },
       {
         "title": "Gamma",
         "url": "https://gamma.app/",
         "description": "用 AI 创建演示、文档和简易网页",
-        "source": "https://ai-bot.cn/sites/995.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgamma.app%2F",
         "order": 70
       },
       {
         "title": "Napkin",
         "url": "https://www.napkin.ai/",
         "description": "将文字内容转换为信息图和示意图",
-        "source": "https://ai-bot.cn/sites/16885.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.napkin.ai%2F",
         "order": 60
       },
       {
         "title": "Kimi PPT助手",
         "url": "https://www.kimi.com/slides",
         "description": "基于主题与资料生成结构化演示文稿",
-        "source": "https://ai-bot.cn/sites/57522.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.kimi.com%2Fslides",
         "order": 50
       },
       {
         "title": "夸克PPT",
         "url": "https://ppt.quark.cn/",
         "description": "提供 AI 大纲、模板和在线 PPT 编辑",
-        "source": "https://ai-bot.cn/sites/66082.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fppt.quark.cn%2F",
         "order": 40
       },
       {
         "title": "百度文库AI助手",
         "url": "https://wenku.baidu.com/ndlaunch/browse/chat?fr=dist_wk_aiasis&dist_source=kfpt-WD&keyword=PPT&searchFr=1&third_id=wkds_98a21f011a37f111f0855b83_400000159",
         "description": "结合文档资料完成总结、写作与 PPT 制作",
-        "source": "https://ai-bot.cn/sites/5037.html",
+        "source": "https://nav-web.luomor.com/#site-ai-office-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwenku.baidu.com%2Fndlaunch%2Fbrowse%2Fchat%3Ffr%3Ddist_wk_aiasis%26dist_source%3Dkfpt-WD%26keyword%3DPPT%26searchFr%3D1%26third_id%3Dwkds_98a21f011a37f111f0855b83_400000159",
         "order": 30
       }
     ]
@@ -329,56 +369,64 @@
         "title": "Claude Code",
         "url": "https://www.anthropic.com/claude-code",
         "description": "在终端和开发工具中协助阅读与修改代码",
-        "source": "https://ai-bot.cn/sites/56948.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.anthropic.com%2Fclaude-code",
         "order": 100
       },
       {
         "title": "Codex",
         "url": "https://openai.com/codex/",
         "description": "OpenAI 面向软件工程任务的编程智能体",
-        "source": "https://ai-bot.cn/sites/53.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fopenai.com%2Fcodex%2F",
         "order": 90
       },
       {
         "title": "TRAE-AI编程",
         "url": "https://www.trae.cn/",
         "description": "提供代码补全、对话和项目级开发的 AI IDE",
-        "source": "https://ai-bot.cn/sites/65814.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.trae.cn%2F",
         "order": 80
       },
       {
         "title": "OpenCode",
         "url": "https://opencode.ai/",
         "description": "开源的终端 AI 编程助手",
-        "source": "https://ai-bot.cn/sites/69806.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fopencode.ai%2F",
         "order": 70
       },
       {
         "title": "Cline",
         "url": "https://cline.bot/",
         "description": "可执行项目级编码任务的开源 VS Code 扩展",
-        "source": "https://ai-bot.cn/sites/83558.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fcline.bot%2F",
         "order": 60
       },
       {
         "title": "CodeBuddy IDE",
         "url": "https://www.codebuddy.ai/",
         "description": "腾讯推出的 AI 原生开发环境",
-        "source": "https://ai-bot.cn/sites/57753.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.codebuddy.ai%2F",
         "order": 50
       },
       {
         "title": "Lovable",
         "url": "https://lovable.dev/",
         "description": "通过自然语言构建全栈 Web 应用",
-        "source": "https://ai-bot.cn/sites/60798.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Flovable.dev%2F",
         "order": 40
       },
       {
         "title": "Kiro",
         "url": "https://kiro.dev/",
         "description": "强调规范驱动开发流程的 AI IDE",
-        "source": "https://ai-bot.cn/sites/57086.html",
+        "source": "https://nav-web.luomor.com/#site-ai-programming-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fkiro.dev%2F",
         "order": 30
       }
     ]
@@ -393,56 +441,64 @@
         "title": "Suno",
         "url": "https://www.suno.com/",
         "description": "根据歌词和风格提示生成完整歌曲",
-        "source": "https://ai-bot.cn/sites/6968.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.suno.com%2F",
         "order": 100
       },
       {
         "title": "ElevenLabs",
         "url": "https://elevenlabs.io/",
         "description": "提供多语言语音合成、配音和声音克隆",
-        "source": "https://ai-bot.cn/sites/4294.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Felevenlabs.io%2F",
         "order": 90
       },
       {
         "title": "MiniMax Audio",
         "url": "https://www.minimax.io/audio",
         "description": "支持文本转语音与多音色音频创作",
-        "source": "https://ai-bot.cn/minimax-audio/",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.minimax.io%2Faudio",
         "order": 80
       },
       {
         "title": "魔音工坊",
         "url": "https://www.moyin.com/",
         "description": "面向视频创作者的配音与音频处理平台",
-        "source": "https://ai-bot.cn/sites/1924.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.moyin.com%2F",
         "order": 70
       },
       {
         "title": "海绵音乐",
         "url": "https://www.haimian.com/",
         "description": "使用 AI 生成旋律、歌词和歌曲",
-        "source": "https://ai-bot.cn/sites/13336.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.haimian.com%2F",
         "order": 60
       },
       {
         "title": "妙响",
         "url": "https://music.douyin.com/studio",
         "description": "抖音推出的 AI 音乐创作工具",
-        "source": "https://ai-bot.cn/sites/86692.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fmusic.douyin.com%2Fstudio",
         "order": 50
       },
       {
         "title": "讯飞听见",
         "url": "https://www.iflyrec.com/zhuanwenzi.html",
         "description": "提供录音转写、翻译和文字整理服务",
-        "source": "https://ai-bot.cn/sites/18898.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.iflyrec.com%2Fzhuanwenzi.html",
         "order": 40
       },
       {
         "title": "TurboScribe",
         "url": "https://turboscribe.ai/",
         "description": "将音视频快速转写为可编辑文本",
-        "source": "https://ai-bot.cn/sites/69917.html",
+        "source": "https://nav-web.luomor.com/#site-ai-audio-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fturboscribe.ai%2F",
         "order": 30
       }
     ]
@@ -457,57 +513,1545 @@
         "title": "秘塔AI搜索",
         "url": "https://metaso.cn/",
         "description": "无广告干扰的 AI 检索与资料整理工具",
-        "source": "https://ai-bot.cn/sites/9499.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fmetaso.cn%2F",
         "order": 100
       },
       {
         "title": "Perplexity",
         "url": "https://www.perplexity.ai/",
         "description": "结合实时网页结果和引用的 AI 答案引擎",
-        "source": "https://ai-bot.cn/sites/65226.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.perplexity.ai%2F",
         "order": 90
       },
       {
         "title": "夸克AI",
         "url": "https://www.quark.cn/",
         "description": "整合搜索、网盘、文档与学习工具",
-        "source": "https://ai-bot.cn/sites/15309.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.quark.cn%2F",
         "order": 80
       },
       {
         "title": "纳米AI",
         "url": "https://www.n.cn/",
         "description": "支持多模型与多模态检索的 AI 搜索",
-        "source": "https://ai-bot.cn/sites/62941.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.n.cn%2F",
         "order": 70
       },
       {
         "title": "360AI搜索",
         "url": "https://so.360.com/",
         "description": "提供网页聚合、摘要和追问的 AI 搜索",
-        "source": "https://ai-bot.cn/sites/11897.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fso.360.com%2F",
         "order": 60
       },
       {
         "title": "知乎直答",
         "url": "https://zhida.zhihu.com/",
         "description": "结合知乎内容生成带引用的回答",
-        "source": "https://ai-bot.cn/sites/13966.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fzhida.zhihu.com%2F",
         "order": 50
       },
       {
         "title": "Devv",
         "url": "https://devv.ai/zh",
         "description": "面向开发者与技术资料检索的 AI 搜索",
-        "source": "https://ai-bot.cn/sites/7108.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fdevv.ai%2Fzh",
         "order": 40
       },
       {
         "title": "Felo",
         "url": "https://felo.ai/search",
         "description": "支持跨语言检索和资料摘要的 AI 搜索",
-        "source": "https://ai-bot.cn/sites/18048.html",
+        "source": "https://nav-web.luomor.com/#site-ai-search-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ffelo.ai%2Fsearch",
         "order": 30
+      }
+    ]
+  },
+  {
+    "name": "烙馍网 / 网站",
+    "slug": "luomor-0",
+    "icon": "fa fa-lightbulb-o",
+    "order": 60,
+    "sites": [
+      {
+        "title": "烙馍网-关注AI与生活",
+        "url": "https://www.luomor.com/",
+        "description": "烙馍网关注AI与生活，Agent Skills、美食、旅游、人文、文化、休闲、娱乐、游戏。烙馍（luò mó）是徐州一种特色传统面食，已有着2000多年的历史，类似煎饼又和煎饼不同，烙馍是用未发酵的面粉和成柔软的面团。",
+        "source": "https://nav-web.luomor.com/#site-luomor-0-0",
+        "image": "https://www.luomor.com/favicon.ico",
+        "order": 100
+      },
+      {
+        "title": "烙馍网 - 游戏导航",
+        "url": "https://games.luomor.com/",
+        "description": "游戏导航",
+        "source": "https://nav-web.luomor.com/#site-luomor-0-1",
+        "image": "https://games.luomor.com/favicon.ico",
+        "order": 90
+      },
+      {
+        "title": "烙馍网 - 应用导航",
+        "url": "https://apps.luomor.com/",
+        "description": "应用导航",
+        "source": "https://nav-web.luomor.com/#site-luomor-0-2",
+        "image": "https://apps.luomor.com/favicon.ico",
+        "order": 80
+      }
+    ]
+  },
+  {
+    "name": "烙馍网 / 博客",
+    "slug": "luomor-1",
+    "icon": "fa fa-lightbulb-o",
+    "order": 55,
+    "sites": [
+      {
+        "title": "烙馍网 - 每日英语",
+        "url": "https://www.luomor.com/daily_english/embed_guide.html",
+        "description": "在 WordPress 中嵌入每日英语句子小部件",
+        "source": "https://nav-web.luomor.com/#site-luomor-1-0",
+        "image": "https://www.luomor.com/favicon.ico",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "烙馍网 / 教育",
+    "slug": "luomor-2",
+    "icon": "fa fa-lightbulb-o",
+    "order": 50,
+    "sites": [
+      {
+        "title": "星光班级宠物园",
+        "url": "https://pet.luomor.com",
+        "description": "星光班级宠物园是一个面向中小学教师的班级管理工具，将积分评价与电子宠物养成玩法相结合。学生通过良好表现获得积分，让宠物成长升级，最终获得毕业徽章。",
+        "source": "https://nav-web.luomor.com/#site-luomor-2-0",
+        "image": "https://pet.luomor.com/assets/images/favicon-MtvhLiNy.ico",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "烙馍网 / 游戏",
+    "slug": "luomor-3",
+    "icon": "fa fa-lightbulb-o",
+    "order": 45,
+    "sites": [
+      {
+        "title": "猪了个猪",
+        "url": "https://games.luomor.com/zhulegezhu",
+        "description": "猪了个猪",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fzhulegezhu",
+        "order": 100
+      },
+      {
+        "title": "卡牌泡泡龙（pc）",
+        "url": "https://games.luomor.com/monsu-bubble-game/",
+        "description": "卡牌泡泡龙（pc）",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fmonsu-bubble-game%2F",
+        "order": 90
+      },
+      {
+        "title": 2048,
+        "url": "https://games.luomor.com/2048/",
+        "description": 2048,
+        "source": "https://nav-web.luomor.com/#site-luomor-3-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2F2048%2F",
+        "order": 80
+      },
+      {
+        "title": "3D魔方",
+        "url": "https://games.luomor.com/cuber/",
+        "description": "3D魔方",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fcuber%2F",
+        "order": 70
+      },
+      {
+        "title": "算数",
+        "url": "https://games.luomor.com/math/",
+        "description": "算数",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fmath%2F",
+        "order": 60
+      },
+      {
+        "title": "甜言蜜语",
+        "url": "https://games.luomor.com/sweet-words",
+        "description": "甜言蜜语",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-5",
+        "image": "https://games.luomor.com/sweet-words/favicon.ico",
+        "order": 50
+      },
+      {
+        "title": "心",
+        "url": "https://games.luomor.com/valentine/",
+        "description": "心",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fvalentine%2F",
+        "order": 40
+      },
+      {
+        "title": "心",
+        "url": "https://games.luomor.com/valentine2/",
+        "description": "心",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fvalentine2%2F",
+        "order": 30
+      },
+      {
+        "title": "心",
+        "url": "https://games.luomor.com/valentine3/",
+        "description": "心",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-8",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fvalentine3%2F",
+        "order": 20
+      },
+      {
+        "title": "坦克大战（pc）",
+        "url": "https://games.luomor.com/battle-city/",
+        "description": "坦克大战（pc）",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-9",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fbattle-city%2F",
+        "order": 10
+      },
+      {
+        "title": "猜灯谜（pc）",
+        "url": "https://games.luomor.com/lantern-festival/riddles.html",
+        "description": "猜灯谜（pc）",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-10",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Flantern-festival%2Friddles.html",
+        "order": 0
+      },
+      {
+        "title": "翻牌",
+        "url": "https://games.luomor.com/memory/",
+        "description": "翻牌",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-11",
+        "image": "https://games.luomor.com/memory/favicon.ico",
+        "order": -10
+      },
+      {
+        "title": "一起答题（mobile）",
+        "url": "https://games.luomor.com/quiz-game",
+        "description": "一起答题（mobile）",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-12",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fquiz-game",
+        "order": -20
+      },
+      {
+        "title": "俄罗斯方块",
+        "url": "https://games.luomor.com/tetris/",
+        "description": "俄罗斯方块",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-13",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Ftetris%2F",
+        "order": -30
+      },
+      {
+        "title": "合成",
+        "url": "https://games.luomor.com/big-watermelon/",
+        "description": "合成",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-14",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fbig-watermelon%2F",
+        "order": -40
+      },
+      {
+        "title": "口红游戏",
+        "url": "https://games.luomor.com/lipstick-game/",
+        "description": "口红游戏",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-15",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Flipstick-game%2F",
+        "order": -50
+      },
+      {
+        "title": "心",
+        "url": "https://games.luomor.com/most-loving-day/heart.html",
+        "description": "心",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-16",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fmost-loving-day%2Fheart.html",
+        "order": -60
+      },
+      {
+        "title": "贪吃蛇（pc）",
+        "url": "https://games.luomor.com/snake-face-control/",
+        "description": "通过人脸控制",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-17",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fsnake-face-control%2F",
+        "order": -70
+      },
+      {
+        "title": "抢红包",
+        "url": "https://games.luomor.com/car/",
+        "description": "抢红包",
+        "source": "https://nav-web.luomor.com/#site-luomor-3-18",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgames.luomor.com%2Fcar%2F",
+        "order": -80
+      }
+    ]
+  },
+  {
+    "name": "烙馍网 / Web应用",
+    "slug": "luomor-4",
+    "icon": "fa fa-lightbulb-o",
+    "order": 40,
+    "sites": [
+      {
+        "title": "双色球随机选号",
+        "url": "https://apps.luomor.com/lottery-color-ball/",
+        "description": "双色球随机选号",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-0",
+        "image": "https://apps.luomor.com/lottery-color-ball/favicon.ico",
+        "order": 100
+      },
+      {
+        "title": "双色球随机选号",
+        "url": "https://apps.luomor.com/lottery-random/",
+        "description": "双色球随机选号",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Flottery-random%2F",
+        "order": 90
+      },
+      {
+        "title": "缘计时器",
+        "url": "https://apps.luomor.com/yuan/",
+        "description": "缘计时器",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-2",
+        "image": "https://apps.luomor.com/yuan/favicon.ico",
+        "order": 80
+      },
+      {
+        "title": "滚屏",
+        "url": "https://apps.luomor.com/2017iwwd/",
+        "description": "滚屏",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2F2017iwwd%2F",
+        "order": 70
+      },
+      {
+        "title": "流程图（pc）",
+        "url": "https://apps.luomor.com/aiflow/",
+        "description": "流程图（pc）",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Faiflow%2F",
+        "order": 60
+      },
+      {
+        "title": "百度地图",
+        "url": "https://apps.luomor.com/bootstrap-baidu-map/",
+        "description": "百度地图",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fbootstrap-baidu-map%2F",
+        "order": 50
+      },
+      {
+        "title": "地球",
+        "url": "https://apps.luomor.com/earth/",
+        "description": "地球",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fearth%2F",
+        "order": 40
+      },
+      {
+        "title": "圣诞节",
+        "url": "https://apps.luomor.com/xmas2020/",
+        "description": "圣诞节",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fxmas2020%2F",
+        "order": 30
+      },
+      {
+        "title": "中国色",
+        "url": "https://apps.luomor.com/chinese-color/",
+        "description": "中国色",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-8",
+        "image": "https://apps.luomor.com/chinese-color/img/favicon.ico",
+        "order": 20
+      },
+      {
+        "title": "AR-Emoji",
+        "url": "https://apps.luomor.com/emoji-scavenger-hunt/",
+        "description": "AR-Emoji",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-9",
+        "image": "https://apps.luomor.com/emoji-scavenger-hunt/img/favicon.ico",
+        "order": 10
+      },
+      {
+        "title": "红包",
+        "url": "https://apps.luomor.com/foolredpacket/",
+        "description": "红包",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-10",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Ffoolredpacket%2F",
+        "order": 0
+      },
+      {
+        "title": "心",
+        "url": "https://apps.luomor.com/math/heart.html",
+        "description": "心",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-11",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fheart.html",
+        "order": -10
+      },
+      {
+        "title": "sin",
+        "url": "https://apps.luomor.com/math/sin.html",
+        "description": "sin",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-12",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fsin.html",
+        "order": -20
+      },
+      {
+        "title": "curve-a",
+        "url": "https://apps.luomor.com/math/curve-a.html",
+        "description": "curve-a",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-13",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fcurve-a.html",
+        "order": -30
+      },
+      {
+        "title": "curve-b",
+        "url": "https://apps.luomor.com/math/curve-b.html",
+        "description": "curve-b",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-14",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fcurve-b.html",
+        "order": -40
+      },
+      {
+        "title": "curve-c",
+        "url": "https://apps.luomor.com/math/curve-c.html",
+        "description": "curve-c",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-15",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fcurve-c.html",
+        "order": -50
+      },
+      {
+        "title": "curve-d",
+        "url": "https://apps.luomor.com/math/curve-d.html",
+        "description": "curve-d",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-16",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fcurve-d.html",
+        "order": -60
+      },
+      {
+        "title": "curve-e",
+        "url": "https://apps.luomor.com/math/curve-e.html",
+        "description": "curve-e",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-17",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fmath%2Fcurve-e.html",
+        "order": -70
+      },
+      {
+        "title": "summary-2020",
+        "url": "https://apps.luomor.com/summary-2020/",
+        "description": "summary-2020",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-18",
+        "image": "https://apps.luomor.com/summary-2020/favicon.ico",
+        "order": -80
+      },
+      {
+        "title": "圣诞节",
+        "url": "https://apps.luomor.com/xmas2021/",
+        "description": "圣诞节",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-19",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapps.luomor.com%2Fxmas2021%2F",
+        "order": -90
+      },
+      {
+        "title": "烙馍网-图像识别",
+        "url": "https://ai-image-recognize.luomor.com/test.php",
+        "description": "图像识别, 中文识别",
+        "source": "https://nav-web.luomor.com/#site-luomor-4-20",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fai-image-recognize.luomor.com%2Ftest.php",
+        "order": -100
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 网站相关",
+    "slug": "util-0",
+    "icon": "fa fa-wrench",
+    "order": 35,
+    "sites": [
+      {
+        "title": "站长工具",
+        "url": "https://tool.chinaz.com/Tools/Unicode.aspx",
+        "description": "站长常用工具，提供 seo/ip/域名/网速/友情链接/权重等查询服务",
+        "source": "https://nav-web.luomor.com/#site-util-0-0",
+        "image": "https://nav-web.luomor.com/assets/logos/chinaz.png",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 搜索相关",
+    "slug": "util-1",
+    "icon": "fa fa-wrench",
+    "order": 30,
+    "sites": [
+      {
+        "title": "you.com",
+        "url": "https://you.com/",
+        "description": "AI搜索引擎、对话、绘图写作等",
+        "source": "https://nav-web.luomor.com/#site-util-1-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fyou.com%2F",
+        "order": 100
+      },
+      {
+        "title": "grep.app",
+        "url": "https://grep.app/",
+        "description": "根据代码搜索github仓库",
+        "source": "https://nav-web.luomor.com/#site-util-1-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgrep.app%2F",
+        "order": 90
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 生成相关",
+    "slug": "util-2",
+    "icon": "fa fa-wrench",
+    "order": 25,
+    "sites": [
+      {
+        "title": "Carbon",
+        "url": "https://carbon.now.sh/",
+        "description": "制作美化后的代码片段图像，支持各类语言",
+        "source": "https://nav-web.luomor.com/#site-util-2-0",
+        "image": "https://nav-web.luomor.com/assets/logos/carbon.png",
+        "order": 100
+      },
+      {
+        "title": "shields 徽章",
+        "url": "https://shields.io/",
+        "description": "制作各种状态的徽章，比如版本，构建状态，测试状态等",
+        "source": "https://nav-web.luomor.com/#site-util-2-1",
+        "image": "https://nav-web.luomor.com/assets/logos/shields-io.svg",
+        "order": 90
+      },
+      {
+        "title": "looka",
+        "url": "https://looka.com/",
+        "description": "在线生成logo的工具，有多种样式可供选择",
+        "source": "https://nav-web.luomor.com/#site-util-2-2",
+        "image": "https://nav-web.luomor.com/assets/logos/looka.png",
+        "order": 80
+      },
+      {
+        "title": "codelf",
+        "url": "https://unbug.github.io/codelf/",
+        "description": "变量命名神器，根据输入的名称返回合理的变量命名列表",
+        "source": "https://nav-web.luomor.com/#site-util-2-3",
+        "image": "https://nav-web.luomor.com/assets/logos/codelf.png",
+        "order": 70
+      },
+      {
+        "title": "gitignore.io",
+        "url": "https://www.toptal.com/developers/gitignore",
+        "description": "根据操作系统/IDE/编程语言等来生成相应的 .gitignore 内容",
+        "source": "https://nav-web.luomor.com/#site-util-2-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.toptal.com%2Fdevelopers%2Fgitignore",
+        "order": 60
+      },
+      {
+        "title": "lastpass 密码生成器",
+        "url": "https://www.lastpass.com/features/password-generator",
+        "description": "随机生成密码，各种字符数字组合",
+        "source": "https://nav-web.luomor.com/#site-util-2-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.lastpass.com%2Ffeatures%2Fpassword-generator",
+        "order": 50
+      },
+      {
+        "title": "gh-profile-readme-generator",
+        "url": "https://rahuldkjain.github.io/gh-profile-readme-generator/",
+        "description": "快速生成丰富的 Github README 个人介绍页",
+        "source": "https://nav-web.luomor.com/#site-util-2-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Frahuldkjain.github.io%2Fgh-profile-readme-generator%2F",
+        "order": 40
+      },
+      {
+        "title": "typing svg",
+        "url": "https://readme-typing-svg.demolab.com/demo/",
+        "description": "生成打字特效 svg",
+        "source": "https://nav-web.luomor.com/#site-util-2-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Freadme-typing-svg.demolab.com%2Fdemo%2F",
+        "order": 30
+      },
+      {
+        "title": "readme.so",
+        "url": "https://readme.so/",
+        "description": "生成项目README的可视界面",
+        "source": "https://nav-web.luomor.com/#site-util-2-8",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Freadme.so%2F",
+        "order": 20
+      },
+      {
+        "title": "substats",
+        "url": "https://substats.spencerwoo.com/builder/",
+        "description": "获取各种社交平台的订阅数，以 Badge 的形式展示",
+        "source": "https://nav-web.luomor.com/#site-util-2-9",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fsubstats.spencerwoo.com%2Fbuilder%2F",
+        "order": 10
+      },
+      {
+        "title": "trianglify",
+        "url": "https://trianglify.io",
+        "description": "生成由很多三角形组成的渐变背景图片",
+        "source": "https://nav-web.luomor.com/#site-util-2-10",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftrianglify.io",
+        "order": 0
+      },
+      {
+        "title": "border radius 图形",
+        "url": "https://9elements.github.io/fancy-border-radius",
+        "description": "生成不同造型的 border-radius",
+        "source": "https://nav-web.luomor.com/#site-util-2-11",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2F9elements.github.io%2Ffancy-border-radius",
+        "order": -10
+      },
+      {
+        "title": "getwaves",
+        "url": "https://getwaves.io",
+        "description": "生成波浪形状的svg图形，用于背景",
+        "source": "https://nav-web.luomor.com/#site-util-2-12",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgetwaves.io",
+        "order": -20
+      },
+      {
+        "title": "haikei",
+        "url": "https://app.haikei.app",
+        "description": "生成多样化背景图",
+        "source": "https://nav-web.luomor.com/#site-util-2-13",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fapp.haikei.app",
+        "order": -30
+      },
+      {
+        "title": "shapedivider",
+        "url": "https://www.shapedivider.app",
+        "description": "可提供提供分界线样式的 svg 作为背景",
+        "source": "https://nav-web.luomor.com/#site-util-2-14",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.shapedivider.app",
+        "order": -40
+      },
+      {
+        "title": "fffuel",
+        "url": "https://fffuel.co",
+        "description": "颜色工具、调色板和免费 SVG 生成器的集合，用于渐变、图案、纹理、形状和背景",
+        "source": "https://nav-web.luomor.com/#site-util-2-15",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ffffuel.co",
+        "order": -50
+      },
+      {
+        "title": "tempmail",
+        "url": "https://tempmail.plus/zh/",
+        "description": "临时生成邮箱使用",
+        "source": "https://nav-web.luomor.com/#site-util-2-16",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftempmail.plus%2Fzh%2F",
+        "order": -60
+      },
+      {
+        "title": "starchart",
+        "url": "https://starchart.cc",
+        "description": "绘制 github 仓库的 star 趋势图",
+        "source": "https://nav-web.luomor.com/#site-util-2-17",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fstarchart.cc",
+        "order": -70
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 文件工具",
+    "slug": "util-3",
+    "icon": "fa fa-wrench",
+    "order": 20,
+    "sites": [
+      {
+        "title": "tinypng",
+        "url": "https://tinypng.com/",
+        "description": "在线图片压缩，批量压缩，WebP、PNG和JPEG图像优化50-80%",
+        "source": "https://nav-web.luomor.com/#site-util-3-0",
+        "image": "https://nav-web.luomor.com/assets/logos/tinypng.png",
+        "order": 100
+      },
+      {
+        "title": "Optimizilla",
+        "url": "https://imagecompressor.com/zh/",
+        "description": "图片压缩，可调节压缩质量",
+        "source": "https://nav-web.luomor.com/#site-util-3-1",
+        "image": "https://nav-web.luomor.com/assets/logos/optimizilla.png",
+        "order": 90
+      },
+      {
+        "title": "youcompress",
+        "url": "https://www.youcompress.com/",
+        "description": "各种类型文件的压缩，MP4, MOV, MP3, PDF, PNG, JPG, JPEG, GIF",
+        "source": "https://nav-web.luomor.com/#site-util-3-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.youcompress.com%2F",
+        "order": 80
+      },
+      {
+        "title": "onlineconvertfree",
+        "url": "https://onlineconvertfree.com/zh/",
+        "description": "在线转换文件格式，又免费又快",
+        "source": "https://nav-web.luomor.com/#site-util-3-3",
+        "image": "https://nav-web.luomor.com/assets/logos/onlineconvertfree.png",
+        "order": 70
+      },
+      {
+        "title": "docsmall",
+        "url": "https://docsmall.com/image-compress",
+        "description": "jpg/png/gif/pdf 压缩，pdf合并，pdf分割",
+        "source": "https://nav-web.luomor.com/#site-util-3-4",
+        "image": "https://nav-web.luomor.com/assets/logos/docsmall.png",
+        "order": 60
+      },
+      {
+        "title": "PDF 派",
+        "url": "https://www.pdfpai.com/",
+        "description": "pdf和其他文件类型互相转换的工具，无限次使用，永久免费",
+        "source": "https://nav-web.luomor.com/#site-util-3-5",
+        "image": "https://nav-web.luomor.com/assets/logos/pdf-pai.png",
+        "order": 50
+      },
+      {
+        "title": "SVG 编辑器",
+        "url": "https://c.runoob.com/more/svgeditor/",
+        "description": "编辑/导出 svg",
+        "source": "https://nav-web.luomor.com/#site-util-3-6",
+        "image": "https://nav-web.luomor.com/assets/logos/svg-editor.png",
+        "order": 40
+      },
+      {
+        "title": "svgo",
+        "url": "https://github.com/svg/svgo",
+        "description": "优化 svg 代码的工具，去掉冗余的字符",
+        "source": "https://nav-web.luomor.com/#site-util-3-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgithub.com%2Fsvg%2Fsvgo",
+        "order": 30
+      },
+      {
+        "title": "tinywow",
+        "url": "https://tinywow.com",
+        "description": "免费工具，用来处理文字、图片、视频、PDF等",
+        "source": "https://nav-web.luomor.com/#site-util-3-8",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftinywow.com",
+        "order": 20
+      },
+      {
+        "title": "file-converter",
+        "url": "https://compress-video.file-converter-online.com/",
+        "description": "在线文件转换",
+        "source": "https://nav-web.luomor.com/#site-util-3-9",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fcompress-video.file-converter-online.com%2F",
+        "order": 10
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 分析工具",
+    "slug": "util-4",
+    "icon": "fa fa-wrench",
+    "order": 15,
+    "sites": [
+      {
+        "title": "analyzemyrepo",
+        "url": "https://analyzemyrepo.com/",
+        "description": "用于了解任何 GitHub 存储库的贡献活跃度",
+        "source": "https://nav-web.luomor.com/#site-util-4-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fanalyzemyrepo.com%2F",
+        "order": 100
+      },
+      {
+        "title": "npm-unpkg",
+        "url": "https://uiwjs.github.io/npm-unpkg/",
+        "description": "快捷查看npm包发布后的目录文件",
+        "source": "https://nav-web.luomor.com/#site-util-4-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fuiwjs.github.io%2Fnpm-unpkg%2F",
+        "order": 90
+      },
+      {
+        "title": "bundlephobia",
+        "url": "https://bundlephobia.com/",
+        "description": "在线查看分析npm包的大小及构成",
+        "source": "https://nav-web.luomor.com/#site-util-4-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fbundlephobia.com%2F",
+        "order": 80
+      },
+      {
+        "title": "npmgraph",
+        "url": "https://npmgraph.js.org/",
+        "description": "查看npm包的拓扑关系图",
+        "source": "https://nav-web.luomor.com/#site-util-4-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fnpmgraph.js.org%2F",
+        "order": 70
+      },
+      {
+        "title": "npm devtool",
+        "url": "https://npm.devtool.tech/",
+        "description": "查看分析npm包的大小和依赖，以及相关包推荐",
+        "source": "https://nav-web.luomor.com/#site-util-4-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fnpm.devtool.tech%2F",
+        "order": 60
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 演示工具",
+    "slug": "util-5",
+    "icon": "fa fa-wrench",
+    "order": 10,
+    "sites": [
+      {
+        "title": "演说",
+        "url": "https://yanshuo.io/",
+        "description": "用于分析 GitHub 存储库的贡献活跃度",
+        "source": "https://nav-web.luomor.com/#site-util-5-0",
+        "image": "https://nav-web.luomor.com/assets/logos/yanshuo.png",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 开发工具",
+    "slug": "util-6",
+    "icon": "fa fa-wrench",
+    "order": 5,
+    "sites": [
+      {
+        "title": "在线工具 tool",
+        "url": "https://tool.lu/",
+        "description": "在线工具,开发人员工具,代码格式化、压缩、加密、解密,下载链接转换,字帖,田字格,进制转换,二维码,正则表达式,json格式化,照片压缩,pdf合并,favicon制作",
+        "source": "https://nav-web.luomor.com/#site-util-6-0",
+        "image": "https://nav-web.luomor.com/assets/logos/tool-lu.png",
+        "order": 100
+      },
+      {
+        "title": "草料二维码",
+        "url": "http://cli.im/",
+        "description": "免费制作出能高效解决业务问题的二维码",
+        "source": "https://nav-web.luomor.com/#site-util-6-1",
+        "image": "https://nav-web.luomor.com/assets/logos/caoliao.png",
+        "order": 90
+      },
+      {
+        "title": "bejson",
+        "url": "https://www.bejson.com/",
+        "description": "在线,JSON,JSON 校验,格式化,xml转json,cron表达式 工具",
+        "source": "https://nav-web.luomor.com/#site-util-6-2",
+        "image": "https://nav-web.luomor.com/assets/logos/bejson.png",
+        "order": 80
+      },
+      {
+        "title": "在线工具 atool",
+        "url": "https://www.atool99.com/",
+        "description": "aTool,工具,在线工具,工具大全,微博热图生成工具,在线多媒体工具,站长工具,站长SEO工具,开发辅助工具",
+        "source": "https://nav-web.luomor.com/#site-util-6-3",
+        "image": "https://nav-web.luomor.com/assets/logos/atool.png",
+        "order": 70
+      },
+      {
+        "title": "简数 mock 数据",
+        "url": "https://data.jianshukeji.com/index.html",
+        "description": "mock 地图数据、jsonp数据、mockjs模板数据接口",
+        "source": "https://nav-web.luomor.com/#site-util-6-4",
+        "image": "https://nav-web.luomor.com/assets/logos/jianshu-mock.png",
+        "order": 60
+      },
+      {
+        "title": "菜鸟工具",
+        "url": "https://c.runoob.com/",
+        "description": "为开发设计人员提供在线工具。致力于打造国内专业WEB开发工具，集成开发环境，WEB开发教程",
+        "source": "https://nav-web.luomor.com/#site-util-6-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fc.runoob.com%2F",
+        "order": 50
+      },
+      {
+        "title": "脚本之家工具库",
+        "url": "http://tools.jb51.net/table",
+        "description": "常用参考对照表，颜色、编码转换、便民查询、站长相关工具",
+        "source": "https://nav-web.luomor.com/#site-util-6-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=http%3A%2F%2Ftools.jb51.net%2Ftable",
+        "order": 40
+      },
+      {
+        "title": "mocky",
+        "url": "https://designer.mocky.io/",
+        "description": "在线生成&管理mock数据接口",
+        "source": "https://nav-web.luomor.com/#site-util-6-7",
+        "image": "https://nav-web.luomor.com/assets/logos/mocky.png",
+        "order": 30
+      },
+      {
+        "title": "实用工具箱",
+        "url": "https://www.idcd.com/tool",
+        "description": "js代码格式化,css代码格式化,js代码格式化,加密解密工具,图片处理,图片裁剪,在线二维码生成等各类在线工具",
+        "source": "https://nav-web.luomor.com/#site-util-6-8",
+        "image": "https://nav-web.luomor.com/assets/logos/idcd-tool.png",
+        "order": 20
+      },
+      {
+        "title": "picsum 占位图",
+        "url": "https://picsum.photos/",
+        "description": "提供各种风格的占位图片，可设置宽高、灰度、模糊等效果",
+        "source": "https://nav-web.luomor.com/#site-util-6-9",
+        "image": "https://nav-web.luomor.com/assets/logos/picsum.png",
+        "order": 10
+      },
+      {
+        "title": "油猴中文网",
+        "url": "https://bbs.tampermonkey.net.cn/",
+        "description": "提供免费油猴脚本插件下载工具",
+        "source": "https://nav-web.luomor.com/#site-util-6-10",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fbbs.tampermonkey.net.cn%2F",
+        "order": 0
+      },
+      {
+        "title": "upstash",
+        "url": "https://upstash.com",
+        "description": "serverless data for Redis",
+        "source": "https://nav-web.luomor.com/#site-util-6-11",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fupstash.com",
+        "order": -10
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 代码运行",
+    "slug": "util-7",
+    "icon": "fa fa-wrench",
+    "order": 0,
+    "sites": [
+      {
+        "title": "jsrun",
+        "url": "https://jsrun.net/",
+        "description": "在线运行代码，分享，打包代码包",
+        "source": "https://nav-web.luomor.com/#site-util-7-0",
+        "image": "https://nav-web.luomor.com/assets/logos/jsrun.png",
+        "order": 100
+      },
+      {
+        "title": "JShare",
+        "url": "https://jshare.com.cn",
+        "description": "一个在线代码测试、托管、分享的工具",
+        "source": "https://nav-web.luomor.com/#site-util-7-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fjshare.com.cn",
+        "order": 90
+      },
+      {
+        "title": "riju.codes",
+        "url": "https://riju.codes/",
+        "description": "在线运行各种语言代码，无需安装环境",
+        "source": "https://nav-web.luomor.com/#site-util-7-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Friju.codes%2F",
+        "order": 80
+      },
+      {
+        "title": "stackblitz",
+        "url": "https://stackblitz.com/",
+        "description": "在线提供前后端项目运行环境，快速演示项目",
+        "source": "https://nav-web.luomor.com/#site-util-7-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fstackblitz.com%2F",
+        "order": 70
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 代码部署",
+    "slug": "util-8",
+    "icon": "fa fa-wrench",
+    "order": -5,
+    "sites": [
+      {
+        "title": "surge",
+        "url": "https://surge.sh/",
+        "description": "快速部署静态网页",
+        "source": "https://nav-web.luomor.com/#site-util-8-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fsurge.sh%2F",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 存储分享",
+    "slug": "util-9",
+    "icon": "fa fa-wrench",
+    "order": -10,
+    "sites": [
+      {
+        "title": "quicknote",
+        "url": "https://quicknote.io/",
+        "description": "在线笔记分享",
+        "source": "https://nav-web.luomor.com/#site-util-9-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fquicknote.io%2F",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "实用工具 / 其他工具",
+    "slug": "util-10",
+    "icon": "fa fa-wrench",
+    "order": -15,
+    "sites": [
+      {
+        "title": "cmd markdown编辑器",
+        "url": "https://www.zybuluo.com/mdeditor",
+        "description": "作业帮在线 Markdown 编辑阅读器，支持实时同步预览，区分写作和阅读模式，支持在线存储，分享文稿网址。",
+        "source": "https://nav-web.luomor.com/#site-util-10-0",
+        "image": "https://nav-web.luomor.com/assets/logos/cmd-markdown.png",
+        "order": 100
+      },
+      {
+        "title": "mdnice",
+        "url": "https://editor.mdnice.com/",
+        "description": "一款 Markdown 微信编辑器，海量主题样式、免费的图床，提供文章一键排版，同时支持知乎、掘金、微信订阅号等多个平台。",
+        "source": "https://nav-web.luomor.com/#site-util-10-1",
+        "image": "https://nav-web.luomor.com/assets/logos/mdnice.png",
+        "order": 90
+      },
+      {
+        "title": "IFTTT",
+        "url": "https://ifttt.com/",
+        "description": "if this than that. 自动化处理各个软件平台间的事件流",
+        "source": "https://nav-web.luomor.com/#site-util-10-2",
+        "image": "https://nav-web.luomor.com/assets/logos/ifttt.png",
+        "order": 80
+      },
+      {
+        "title": "asciinema",
+        "url": "https://asciinema.org/",
+        "description": "录制终端会话，并且可以在web上共享，可复制的命令行展示",
+        "source": "https://nav-web.luomor.com/#site-util-10-3",
+        "image": "https://nav-web.luomor.com/assets/logos/asciinema.png",
+        "order": 70
+      },
+      {
+        "title": "求字体",
+        "url": "https://www.qiuziti.com/",
+        "description": "字体下载-提供中文和英文字体库下载、识别与预览服务，找字体的好帮手",
+        "source": "https://nav-web.luomor.com/#site-util-10-4",
+        "image": "https://nav-web.luomor.com/assets/logos/qiuziti.png",
+        "order": 60
+      },
+      {
+        "title": "Flag counter",
+        "url": "https://www.flagcounter.com/index.html",
+        "description": "免费统计页面被访问过的国家数量，并以旗帜展示",
+        "source": "https://nav-web.luomor.com/#site-util-10-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.flagcounter.com%2Findex.html",
+        "order": 50
+      },
+      {
+        "title": "jsdocs npm包文档",
+        "url": "https://www.jsdocs.io/",
+        "description": "解析npm包，并展示相关导出可用方法的站点",
+        "source": "https://nav-web.luomor.com/#site-util-10-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.jsdocs.io%2F",
+        "order": 40
+      },
+      {
+        "title": "gitter.im",
+        "url": "https://gitter.im/",
+        "description": "开发者在线沟通的聊天室",
+        "source": "https://nav-web.luomor.com/#site-util-10-7",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fgitter.im%2F",
+        "order": 30
+      },
+      {
+        "title": "font-source",
+        "url": "https://fontsource.org/",
+        "description": "引用开源字体库",
+        "source": "https://nav-web.luomor.com/#site-util-10-8",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ffontsource.org%2F",
+        "order": 20
+      },
+      {
+        "title": "ossinsight",
+        "url": "https://ossinsight.io/",
+        "description": "分析Github开源项目，数据+视图",
+        "source": "https://nav-web.luomor.com/#site-util-10-9",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fossinsight.io%2F",
+        "order": 10
+      },
+      {
+        "title": "chatwoot",
+        "url": "https://www.chatwoot.com/",
+        "description": "开源的在线聊天应用，可用作客服",
+        "source": "https://nav-web.luomor.com/#site-util-10-10",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.chatwoot.com%2F",
+        "order": 0
+      },
+      {
+        "title": "emoji-cheat-sheet",
+        "url": "https://www.webfx.com/tools/emoji-cheat-sheet/",
+        "description": "emoji 格式符号速查表",
+        "source": "https://nav-web.luomor.com/#site-util-10-11",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.webfx.com%2Ftools%2Femoji-cheat-sheet%2F",
+        "order": -10
+      },
+      {
+        "title": "dub",
+        "url": "https://dub.sh",
+        "description": "短链接服务，点击分析，也可以自己部署使用",
+        "source": "https://nav-web.luomor.com/#site-util-10-12",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fdub.sh",
+        "order": -20
+      },
+      {
+        "title": "八九网",
+        "url": "https://bajiu.cn/ditu/?id=20676",
+        "description": "经纬度查询,经纬度定位查询,经纬度地图",
+        "source": "https://nav-web.luomor.com/#site-util-10-13",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fbajiu.cn%2Fditu%2F%3Fid%3D20676",
+        "order": -30
+      }
+    ]
+  },
+  {
+    "name": "前端相关 / css 相关",
+    "slug": "fe-0",
+    "icon": "fa fa-html5",
+    "order": -20,
+    "sites": [
+      {
+        "title": "css 动画工具",
+        "url": "https://www.w3cways.com/css3-animation-tool",
+        "description": "css3动画工具,css3动画效果,Css3动画参考",
+        "source": "https://nav-web.luomor.com/#site-fe-0-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.w3cways.com%2Fcss3-animation-tool",
+        "order": 100
+      },
+      {
+        "title": "animista - css animation",
+        "url": "https://animista.net/play/basic",
+        "description": "提供了一系列预设的动画",
+        "source": "https://nav-web.luomor.com/#site-fe-0-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fanimista.net%2Fplay%2Fbasic",
+        "order": 90
+      }
+    ]
+  },
+  {
+    "name": "前端相关 / 性能相关",
+    "slug": "fe-1",
+    "icon": "fa fa-html5",
+    "order": -25,
+    "sites": [
+      {
+        "title": "Pingdom",
+        "url": "https://tools.pingdom.com/",
+        "description": "免费的网站速度测试，可以分析网站的加载速度及优化说明",
+        "source": "https://nav-web.luomor.com/#site-fe-1-0",
+        "image": "https://nav-web.luomor.com/assets/logos/pingdom.png",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "前端相关 / 工具库",
+    "slug": "fe-2",
+    "icon": "fa fa-html5",
+    "order": -30,
+    "sites": [
+      {
+        "title": "bpmn 流程建模工具",
+        "url": "https://bpmn.io/toolkit/bpmn-js/",
+        "description": "生成业务流程模型的工具，类似流程图",
+        "source": "https://nav-web.luomor.com/#site-fe-2-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fbpmn.io%2Ftoolkit%2Fbpmn-js%2F",
+        "order": 100
+      },
+      {
+        "title": "MDX",
+        "url": "https://mdxjs.com/docs/",
+        "description": "markdown 中通过 jsx 渲染组件，组件中插入 markdown",
+        "source": "https://nav-web.luomor.com/#site-fe-2-1",
+        "image": "https://nav-web.luomor.com/assets/logos/mdx.png",
+        "order": 90
+      },
+      {
+        "title": "rrweb 录制网页",
+        "url": "https://www.rrweb.io/",
+        "description": "Web 录制与回放的工具库",
+        "source": "https://nav-web.luomor.com/#site-fe-2-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.rrweb.io%2F",
+        "order": 80
+      }
+    ]
+  },
+  {
+    "name": "前端相关 / 组件库",
+    "slug": "fe-3",
+    "icon": "fa fa-html5",
+    "order": -35,
+    "sites": [
+      {
+        "title": "handsome-css",
+        "url": "https://www.handsome-css.com/",
+        "description": "有趣开源的纯css特效组件",
+        "source": "https://nav-web.luomor.com/#site-fe-3-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.handsome-css.com%2F",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "前端相关 / 动画库",
+    "slug": "fe-4",
+    "icon": "fa fa-html5",
+    "order": -40,
+    "sites": [
+      {
+        "title": "GreenSock",
+        "url": "https://greensock.com/",
+        "description": "一个行业标准JavaScript动画库，可以制作出在每个主要浏览器中都能工作的高性能动画。",
+        "source": "https://nav-web.luomor.com/#site-fe-4-0",
+        "image": "https://nav-web.luomor.com/assets/logos/greensock.png",
+        "order": 100
+      },
+      {
+        "title": "framer - motion 动画控制库",
+        "url": "https://www.framer.com/motion/",
+        "description": "Framer Motion is a production-ready React animation and gesture library.",
+        "source": "https://nav-web.luomor.com/#site-fe-4-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.framer.com%2Fmotion%2F",
+        "order": 90
+      },
+      {
+        "title": "vue motion 动画库",
+        "url": "https://motion.vueuse.org/",
+        "description": "结合 vueuse 使用的动画库",
+        "source": "https://nav-web.luomor.com/#site-fe-4-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fmotion.vueuse.org%2F",
+        "order": 80
+      },
+      {
+        "title": "spritejs",
+        "url": "http://spritejs.com",
+        "description": "跨平台的高性能图形系统",
+        "source": "https://nav-web.luomor.com/#site-fe-4-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=http%3A%2F%2Fspritejs.com",
+        "order": 70
+      },
+      {
+        "title": "matter.js",
+        "url": "https://brm.io/matter-js/",
+        "description": "2D 刚体物理引擎",
+        "source": "https://nav-web.luomor.com/#site-fe-4-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fbrm.io%2Fmatter-js%2F",
+        "order": 60
+      }
+    ]
+  },
+  {
+    "name": "前端相关 / 解决方案",
+    "slug": "fe-5",
+    "icon": "fa fa-html5",
+    "order": -45,
+    "sites": [
+      {
+        "title": "帆软BI（finebi）",
+        "url": "https://www.finebi.com/",
+        "description": "大数据分析的BI软件平台",
+        "source": "https://nav-web.luomor.com/#site-fe-5-0",
+        "image": "https://nav-web.luomor.com/assets/logos/finebi.png",
+        "order": 100
+      },
+      {
+        "title": "umami",
+        "url": "https://umami.is/",
+        "description": "开源的 Google Analytics 替代方案，可以私有部署",
+        "source": "https://nav-web.luomor.com/#site-fe-5-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fumami.is%2F",
+        "order": 90
+      }
+    ]
+  },
+  {
+    "name": "设计相关 / icon图标",
+    "slug": "design-0",
+    "icon": "fa fa-paint-brush",
+    "order": -50,
+    "sites": [
+      {
+        "title": "icones",
+        "url": "https://icones.js.org/",
+        "description": "各种类型的icon图标，供代码中引用",
+        "source": "https://nav-web.luomor.com/#site-design-0-0",
+        "image": "https://nav-web.luomor.com/assets/logos/icones.png",
+        "order": 100
+      },
+      {
+        "title": "flaticon",
+        "url": "https://www.flaticon.com/",
+        "description": "免费下载icon和贴纸",
+        "source": "https://nav-web.luomor.com/#site-design-0-1",
+        "image": "https://nav-web.luomor.com/assets/logos/flaticon.png",
+        "order": 90
+      },
+      {
+        "title": "icons",
+        "url": "https://igoutu.cn/",
+        "description": "收集了很多图标、插图、音乐、设计工具等",
+        "source": "https://nav-web.luomor.com/#site-design-0-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Figoutu.cn%2F",
+        "order": 80
+      },
+      {
+        "title": "worldvectorlogo",
+        "url": "https://worldvectorlogo.com/",
+        "description": "收录了世界各地的矢量 LOGO图标",
+        "source": "https://nav-web.luomor.com/#site-design-0-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fworldvectorlogo.com%2F",
+        "order": 70
+      },
+      {
+        "title": "iconbolt",
+        "url": "https://www.iconbolt.com/",
+        "description": "7w多个SVG 图标的仓库,免费使用",
+        "source": "https://nav-web.luomor.com/#site-design-0-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.iconbolt.com%2F",
+        "order": 60
+      },
+      {
+        "title": "tabler-icons",
+        "url": "https://tabler-icons.io/",
+        "description": "一组超过 3400 个免费的 MIT 许可的高质量 SVG 图标",
+        "source": "https://nav-web.luomor.com/#site-design-0-5",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftabler-icons.io%2F",
+        "order": 50
+      },
+      {
+        "title": "animated-icons",
+        "url": "https://icons8.com/animated-icons",
+        "description": "动态图标下载、制作",
+        "source": "https://nav-web.luomor.com/#site-design-0-6",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ficons8.com%2Fanimated-icons",
+        "order": 40
+      }
+    ]
+  },
+  {
+    "name": "设计相关 / 设计资源",
+    "slug": "design-1",
+    "icon": "fa fa-paint-brush",
+    "order": -55,
+    "sites": [
+      {
+        "title": "中国色",
+        "url": "http://zhongguose.com/",
+        "description": "罗列了中国的传统色彩，界面过渡流畅治愈",
+        "source": "https://nav-web.luomor.com/#site-design-1-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=http%3A%2F%2Fzhongguose.com%2F",
+        "order": 100
+      },
+      {
+        "title": "中国色彩",
+        "url": "https://chinese-colors.heyfe.org/",
+        "description": "罗列了中国的传统色彩，UI设计更加漂亮",
+        "source": "https://nav-web.luomor.com/#site-design-1-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fchinese-colors.heyfe.org%2F",
+        "order": 90
+      },
+      {
+        "title": "storyset",
+        "url": "https://storyset.com/",
+        "description": "提供免费的插画图",
+        "source": "https://nav-web.luomor.com/#site-design-1-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fstoryset.com%2F",
+        "order": 80
+      },
+      {
+        "title": "htmlrev",
+        "url": "https://htmlrev.com/",
+        "description": "免费提供多个 landing page 样式供下载",
+        "source": "https://nav-web.luomor.com/#site-design-1-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fhtmlrev.com%2F",
+        "order": 70
+      }
+    ]
+  },
+  {
+    "name": "设计相关 / 灵感来源",
+    "slug": "design-2",
+    "icon": "fa fa-paint-brush",
+    "order": -60,
+    "sites": [
+      {
+        "title": "优优网",
+        "url": "https://uiiiuiii.com/inspirations/ui",
+        "description": "网页灵感采集、网页模板、设计相关",
+        "source": "https://nav-web.luomor.com/#site-design-2-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fuiiiuiii.com%2Finspirations%2Fui",
+        "order": 100
+      },
+      {
+        "title": "pagecollective",
+        "url": "https://pagecollective.com/",
+        "description": "PC端页面收藏，找页面布局灵感",
+        "source": "https://nav-web.luomor.com/#site-design-2-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fpagecollective.com%2F",
+        "order": 90
+      },
+      {
+        "title": "screenlane",
+        "url": "https://screenlane.com/",
+        "description": "移动端页面收藏，找设计灵感",
+        "source": "https://nav-web.luomor.com/#site-design-2-2",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fscreenlane.com%2F",
+        "order": 80
+      },
+      {
+        "title": "webdesignerdepot",
+        "url": "https://www.webdesignerdepot.com",
+        "description": "设计网站&博客，界面可定制",
+        "source": "https://nav-web.luomor.com/#site-design-2-3",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.webdesignerdepot.com",
+        "order": 70
+      },
+      {
+        "title": "xmind 脑图合集",
+        "url": "https://xmind.app/share/",
+        "description": "可以从一些优秀案例提取灵感，制作更清晰好看的脑图",
+        "source": "https://nav-web.luomor.com/#site-design-2-4",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fxmind.app%2Fshare%2F",
+        "order": 60
+      }
+    ]
+  },
+  {
+    "name": "设计相关 / 在线设计",
+    "slug": "design-3",
+    "icon": "fa fa-paint-brush",
+    "order": -65,
+    "sites": [
+      {
+        "title": "pixso",
+        "url": "https://pixso.cn/",
+        "description": "在线设计协作工具，丰富的设计资源",
+        "source": "https://nav-web.luomor.com/#site-design-3-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fpixso.cn%2F",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "学习资源 / RSS 相关",
+    "slug": "learn-0",
+    "icon": "fa fa-bookmark",
+    "order": -70,
+    "sites": [
+      {
+        "title": "RSSHub",
+        "url": "https://docs.rsshub.app/",
+        "description": "开源、简单易用、易于扩展的 RSS 生成器",
+        "source": "https://nav-web.luomor.com/#site-learn-0-0",
+        "image": "https://nav-web.luomor.com/assets/logos/rsshub.png",
+        "order": 100
+      },
+      {
+        "title": "feedly",
+        "url": "https://feedly.com",
+        "description": "rss 订阅源在线阅读，主动关心感兴趣的信息流",
+        "source": "https://nav-web.luomor.com/#site-learn-0-1",
+        "image": "https://nav-web.luomor.com/assets/logos/feedly.png",
+        "order": 90
+      }
+    ]
+  },
+  {
+    "name": "学习资源 / 知识输入",
+    "slug": "learn-1",
+    "icon": "fa fa-bookmark",
+    "order": -75,
+    "sites": [
+      {
+        "title": "roadmap - 开发学习路线",
+        "url": "https://roadmap.sh/",
+        "description": "开发人员推荐学习路线，各个领域知识面概括",
+        "source": "https://nav-web.luomor.com/#site-learn-1-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Froadmap.sh%2F",
+        "order": 100
+      },
+      {
+        "title": "patterns learning",
+        "url": "https://www.patterns.dev/",
+        "description": "在线学习设计模式（react、vue， etc..），也可以下载PDF阅读",
+        "source": "https://nav-web.luomor.com/#site-learn-1-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.patterns.dev%2F",
+        "order": 90
+      },
+      {
+        "title": "google developer - web",
+        "url": "https://developers.google.cn/web",
+        "description": "Build the next generation of web experiences.",
+        "source": "https://nav-web.luomor.com/#site-learn-1-2",
+        "image": "https://nav-web.luomor.com/assets/logos/google-developer-web.png",
+        "order": 80
+      }
+    ]
+  },
+  {
+    "name": "有趣网站 / 随机跳转",
+    "slug": "funny-0",
+    "icon": "fa fa-gamepad",
+    "order": -80,
+    "sites": [
+      {
+        "title": "十年之约",
+        "url": "https://www.foreverblog.cn/go.html",
+        "description": "虫洞-随机访问十年之约成员的网站",
+        "source": "https://nav-web.luomor.com/#site-funny-0-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwww.foreverblog.cn%2Fgo.html",
+        "order": 100
+      },
+      {
+        "title": "开往",
+        "url": "https://travellings.link/",
+        "description": "开往-友链接力",
+        "source": "https://nav-web.luomor.com/#site-funny-0-1",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftravellings.link%2F",
+        "order": 90
+      }
+    ]
+  },
+  {
+    "name": "有趣网站 / 音乐相关",
+    "slug": "funny-1",
+    "icon": "fa fa-gamepad",
+    "order": -85,
+    "sites": [
+      {
+        "title": "radio在线听",
+        "url": "https://radiooooo.com",
+        "description": "在线聆听世界各个国家不同时代的歌曲",
+        "source": "https://nav-web.luomor.com/#site-funny-1-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fradiooooo.com",
+        "order": 100
+      }
+    ]
+  },
+  {
+    "name": "有趣网站 / 地图相关",
+    "slug": "funny-2",
+    "icon": "fa fa-gamepad",
+    "order": -90,
+    "sites": [
+      {
+        "title": "有趣街景",
+        "url": "https://neal.fun/wonders-of-street-view/",
+        "description": "随机有趣的谷歌街景",
+        "source": "https://nav-web.luomor.com/#site-funny-2-0",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fneal.fun%2Fwonders-of-street-view%2F",
+        "order": 100
       }
     ]
   }

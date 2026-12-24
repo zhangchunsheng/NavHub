@@ -48,6 +48,8 @@ screenshot.png太大了
 内容
 删除网址中如下内容“内容整理参考：AI工具集”
 批量更新已有数据是否支持
+数据已更新，inc/inc.php还需要修改吗？
+内容填充，从网站https://nav-web.luomor.com/获取所有内容
 ```
 
 ```shell
