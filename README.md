@@ -8,7 +8,7 @@ WordPress 版 NavHub 主题。<a href="https://nav.luomor.com/">前往演示站<
 ### 首页截图
 <br/>
 
-![Thumbnail_index](https://nav-web.luomor.com/luomor-nav.screenshot.png)
+![luomor-nav](https://nav-web.luomor.com/luomor-nav.screenshot.jpg)
 <br/>
 
 ### 环境要求
