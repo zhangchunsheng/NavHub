@@ -46,3 +46,22 @@ luomor-nav目录是一个不依赖wordpress的NavHub版本，仅使用前端代�
 luomor-nav.screenshot.jpg太大了
 screenshot.png太大了
 ```
+
+```shell
+nav-ai
+使用tailwind重构页面，重新设计页面
+根据index.html，所有页面都需要重新设计
+https://nav-ai.luomor.com/news/20230620/
+页面对pc浏览不友好，并且间距存在问题
+根据nav-ai的样式重构../website-nav项目
+所有页面均增加<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6096731848877113" crossorigin="anonymous"></script>
+website-nav优化一下github action
+Evaluating build-and-deploy.if
+Evaluating: success()
+Result: true
+Requested labels: ubuntu-20.04
+Job defined at: luomor-web/website-nav/.github/workflows/deploy.yml@refs/heads/main
+Waiting for a runner to pick up this job...
+website-nav
+更新./public/logo.png
+```
