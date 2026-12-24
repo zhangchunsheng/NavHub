@@ -44,4 +44,5 @@ https://nav.luomor.com/wp-login.php?loggedout=true&wp_lang=zh_CN
 login.png太大了
 luomor-nav目录是一个不依赖wordpress的NavHub版本，仅使用前端代码实现，按NavHub的样式和功能重构
 luomor-nav.screenshot.jpg太大了
+screenshot.png太大了
 ```
