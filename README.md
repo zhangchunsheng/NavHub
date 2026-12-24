@@ -57,7 +57,7 @@ RewriteRule . /index.php [L]
 <br/>
 
 ### 感谢
-感谢 <a href="https://github.com/luomor-web/luomor-nav" target="_blank">Viggo</a> 的前台设计
+感谢 <a href="https://github.com/zhangchunsheng/NavHub" target="_blank">NavHub</a> 的前台设计
 <br/>
 
 ### 更新
