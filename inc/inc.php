@@ -282,6 +282,18 @@ if( io_get_option('ioc_pingback') ) :
 endif;
 
 /**
+ * Remove the legacy seed attribution while keeping source URLs in the data file.
+ */
+function navhub_remove_legacy_seed_attribution( $content ) {
+	if ( false === strpos( $content, '内容整理参考：' ) ) {
+		return $content;
+	}
+
+	return preg_replace( '#<p>\s*内容整理参考：<a\b[^>]*>AI工具集</a>\s*</p>#i', '', $content );
+}
+add_filter( 'the_content', 'navhub_remove_legacy_seed_attribution', 20 );
+
+/**
  * 文章自动nofollow
  */
 add_filter( 'the_content', 'ioc_seo_wl');

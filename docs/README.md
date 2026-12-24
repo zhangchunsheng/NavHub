@@ -45,6 +45,9 @@ login.png太大了
 luomor-nav目录是一个不依赖wordpress的NavHub版本，仅使用前端代码实现，按NavHub的样式和功能重构
 luomor-nav.screenshot.jpg太大了
 screenshot.png太大了
+内容
+删除网址中如下内容“内容整理参考：AI工具集”
+批量更新已有数据是否支持
 ```
 
 ```shell

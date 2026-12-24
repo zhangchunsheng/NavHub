@@ -210,17 +210,13 @@ class NavHub_Seed_Command {
     }
 
     /**
-     * Build post content with the description and source attribution.
+     * Build post content with the site description.
      *
      * @param array $site Site data.
      * @return string
      */
     private function get_post_content( $site ) {
-        return sprintf(
-            '<p>%1$s</p><p>内容整理参考：<a href="%2$s" target="_blank" rel="noopener noreferrer">AI工具集</a></p>',
-            esc_html( $site['description'] ),
-            esc_url( $site['source'] )
-        );
+        return sprintf( '<p>%s</p>', esc_html( $site['description'] ) );
     }
 
     /**
