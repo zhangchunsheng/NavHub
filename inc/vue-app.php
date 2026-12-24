@@ -421,7 +421,7 @@ function navhub_get_vue_data() {
             'description'   => get_bloginfo( 'description' ),
             'homeUrl'       => home_url( '/' ),
             'logoMark'      => io_get_option( 'logo_small', get_theme_file_uri( '/images/logo-mark.svg' ) ),
-            'githubUrl'     => 'https://github.com/zhangchunsheng/NavHub',
+            'githubUrl'     => 'https://github.com/zhangchunsheng',
             'contributeUrl' => navhub_vue_contribute_url(),
         ),
         'user' => $user,

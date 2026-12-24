@@ -49,7 +49,7 @@ export default {
     description: '精心筛选实用的 AI 工具，让每一次搜索都更接近答案。',
     homeUrl: '/',
     logoMark: logoMark,
-    githubUrl: 'https://github.com/zhangchunsheng/NavHub',
+    githubUrl: 'https://github.com/zhangchunsheng',
     contributeUrl: '#directory',
   },
   user: {

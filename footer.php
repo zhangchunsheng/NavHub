@@ -34,7 +34,7 @@ if ($police_icp = io_get_option('police_icp')) {
                     <!---请保留版权说明，谢谢---->
                     <div class="footer-text">
                         Copyright © <?php echo date('Y') ?> <?php bloginfo('name'); ?> <?php echo $_icp ?>
-                        &nbsp;&nbsp;Design by <a href="https://github.com/luomor-web/luomor-nav" target="_blank"><strong>NavHub</strong></a>&nbsp;&nbsp;Modify by <a href="https://github.com/zhangchunsheng/NavHub" target="_blank"><strong>Peter</strong></a>
+                        &nbsp;&nbsp;Design by <a href="https://github.com/zhangchunsheng/NavHub" target="_blank"><strong>NavHub</strong></a>&nbsp;&nbsp;Modify by <a href="https://github.com/zhangchunsheng" target="_blank"><strong>Peter</strong></a>
                     </div>
                     <!---请保留版权说明，谢谢---->
                 </div>
