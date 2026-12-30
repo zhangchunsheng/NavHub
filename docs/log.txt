@@ -65,3 +65,63 @@ pnpm [ERR_INVALID_THIS]: Value of "this" must be of type URLSearchParams
  WARN  GET https://registry.npmjs.org/@ctrl/tinycolor/-/tinycolor-3.4.1.tgz error (ERR_INVALID_THIS). Will retry in 10 seconds. 2 retries left.
  WARN  GET https://registry.npmjs.org/@floating-ui/dom/-/dom-0.5.4.tgz error (ERR_INVALID_THIS). Will retry in 10 seconds. 2 retries left.
 Error: Process completed with exit code 1.
+
+* Host www.luomor.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 39.106.201.30
+*   Trying 39.106.201.30:443...
+* Connected to www.luomor.com (39.106.201.30) port 443
+* ALPN: curl offers h2,http/1.1
+* (304) (OUT), TLS handshake, Client hello (1):
+*  CAfile: /etc/ssl/cert.pem
+*  CApath: none
+* (304) (IN), TLS handshake, Server hello (2):
+* TLSv1.2 (IN), TLS handshake, Certificate (11):
+* TLSv1.2 (IN), TLS handshake, Server key exchange (12):
+* TLSv1.2 (IN), TLS handshake, Server finished (14):
+* TLSv1.2 (OUT), TLS handshake, Client key exchange (16):
+* TLSv1.2 (OUT), TLS change cipher, Change cipher spec (1):
+* TLSv1.2 (OUT), TLS handshake, Finished (20):
+* TLSv1.2 (IN), TLS change cipher, Change cipher spec (1):
+* TLSv1.2 (IN), TLS handshake, Finished (20):
+* SSL connection using TLSv1.2 / ECDHE-RSA-CHACHA20-POLY1305 / [blank] / UNDEF
+* ALPN: server accepted h2
+* Server certificate:
+*  subject: CN=luomor.com
+*  start date: Dec  9 00:00:00 2026 GMT
+*  expire date: Mar  9 23:59:59 2027 GMT
+*  subjectAltName: host "www.luomor.com" matched cert's "*.luomor.com"
+*  issuer: C=AT; O=ZeroSSL GmbH; CN=ZeroSSL RSA DV SSL CA 2
+*  SSL certificate verify ok.
+* using HTTP/2
+* Server auth using Basic with user 'aradmin'
+* [HTTP/2] [1] OPENED stream for https://www.luomor.com/wp-json/wp/v2/users/me
+* [HTTP/2] [1] [:method: GET]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: www.luomor.com]
+* [HTTP/2] [1] [:path: /wp-json/wp/v2/users/me]
+* [HTTP/2] [1] [authorization: Basic YXJhZG1pbjpSNU8wIHpraXkgS1dsZyA0Rm1jIHM5VjMgNllpaA==]
+* [HTTP/2] [1] [user-agent: curl/8.7.1]
+* [HTTP/2] [1] [accept: */*]
+> GET /wp-json/wp/v2/users/me HTTP/2
+> Host: www.luomor.com
+> Authorization: Basic YXJhZG1pbjpSNU8wIHpraXkgS1dsZyA0Rm1jIHM5VjMgNllpaA==
+> User-Agent: curl/8.7.1
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/2 500 
+< server: nginx
+< date: Thu, 24 Dec 2026 15:48:41 GMT
+< content-type: application/json; charset=UTF-8
+< vary: Accept-Encoding, Cookie
+< x-robots-tag: noindex
+< link: <https://www.luomor.com/wp-json/>; rel="https://api.w.org/"
+< x-content-type-options: nosniff
+< access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link
+< access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type
+< expires: Wed, 11 Jan 1984 05:00:00 GMT
+< cache-control: no-cache, must-revalidate, max-age=0, no-store, private
+< 
+* Connection #0 to host www.luomor.com left intact
+{"code":"incorrect_password","message":"<strong>Error:<\/strong> The password you entered for the username <strong>aradmin<\/strong> is incorrect. <a href=\"https:\/\/www.luomor.com\/wp-login.php?action=lostpassword\">Lost your password?<\/a>","data":null}%   

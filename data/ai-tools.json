@@ -604,6 +604,102 @@
         "source": "https://nav-web.luomor.com/#site-luomor-0-2",
         "image": "https://apps.luomor.com/favicon.ico",
         "order": 80
+      },
+      {
+        "title": "田字格字帖生成器",
+        "url": "https://zt.luomor.com/",
+        "description": "支持田字格、米字格、笔顺和拼音的在线字帖生成与打印工具。",
+        "source": "https://zt.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fzt.luomor.com%2F",
+        "order": 60
+      },
+      {
+        "title": "EngLift 英语可视化学习实验室",
+        "url": "https://englift.luomor.com/",
+        "description": "用时态时间线、介词地图和音标图谱辅助英语学习，提供双语例句与练习。",
+        "source": "https://englift.luomor.com/",
+        "image": "https://englift.luomor.com/favicon.svg",
+        "order": 50
+      },
+      {
+        "title": "烙馍网在线工具",
+        "url": "https://toolboxy.luomor.com/",
+        "description": "时间戳、JSON、加解密、翻译、字典、计算器和图片处理等在线工具合集。",
+        "source": "https://toolboxy.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftoolboxy.luomor.com%2F",
+        "order": 40
+      },
+      {
+        "title": "Wayu 蛙鱼 WordPress 主题",
+        "url": "https://wayu.luomor.com/",
+        "description": "清透顺滑的 WordPress 开源主题，支持日夜模式、主题配色和动态效果。",
+        "source": "https://wayu.luomor.com/",
+        "image": "https://wayu.luomor.com/brand/wayu.png",
+        "order": 30
+      },
+      {
+        "title": "烙馍主题",
+        "url": "https://wp-theme.luomor.com/",
+        "description": "烙馍主题官方网站，展示主题设计与相关资源。",
+        "source": "https://wp-theme.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fwp-theme.luomor.com%2F",
+        "order": 20
+      },
+      {
+        "title": "拾遗｜非遗名录",
+        "url": "https://ich.luomor.com/",
+        "description": "收录 UNESCO 与中国国家级非遗项目，支持按国家、省区市查询。",
+        "source": "https://ich.luomor.com/",
+        "image": "https://ich.luomor.com/favicon.svg",
+        "order": 10
+      },
+      {
+        "title": "Bio Skills Hub 生物分析 AI 技能库",
+        "url": "https://biohub.luomor.com/",
+        "description": "面向基因组学、蛋白质、单细胞、药物研发和临床医疗的 AI Agent Skills 离线库。",
+        "source": "https://biohub.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fbiohub.luomor.com%2F",
+        "order": 0
+      },
+      {
+        "title": "双休企业名录",
+        "url": "https://tdwc.luomor.com/",
+        "description": "由社区共同维护的双休企业名录，可按地区、行业和名称查询。",
+        "source": "https://tdwc.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Ftdwc.luomor.com%2F",
+        "order": -10
+      },
+      {
+        "title": "LuomorDriver 云盘",
+        "url": "https://driver-f.luomor.com/",
+        "description": "LuomorDriver 云盘，提供文件存储、管理与分享服务。",
+        "source": "https://driver-f.luomor.com/",
+        "image": "https://driver-f.luomor.com/favicon.svg",
+        "order": -20
+      },
+      {
+        "title": "2026 世界杯赛程与比分",
+        "url": "https://worldcup2026.luomor.com/",
+        "description": "2026 美加墨世界杯赛程、AI 比分预测、实时比分和分组信息，支持中英双语。",
+        "source": "https://worldcup2026.luomor.com/",
+        "image": "https://worldcup2026.luomor.com/favicon.svg",
+        "order": -30
+      },
+      {
+        "title": "春节快乐 2022",
+        "url": "https://spring-festival.luomor.com/",
+        "description": "2022 年春节主题互动页面。",
+        "source": "https://spring-festival.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fspring-festival.luomor.com%2F",
+        "order": -40
+      },
+      {
+        "title": "Linux 命令查询手册",
+        "url": "https://shell.luomor.com/",
+        "description": "提供 Linux 命令语法、参数和示例，支持实时搜索与分类筛选。",
+        "source": "https://shell.luomor.com/",
+        "image": "https://t3.gstatic.cn/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&size=256&url=https%3A%2F%2Fshell.luomor.com%2F",
+        "order": -50
       }
     ]
   },

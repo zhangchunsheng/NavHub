@@ -50,6 +50,19 @@ screenshot.png太大了
 批量更新已有数据是否支持
 数据已更新，inc/inc.php还需要修改吗？
 内容填充，从网站https://nav-web.luomor.com/获取所有内容
+内容填充，添加以下网站
+https://zt.luomor.com/
+https://englift.luomor.com/
+https://toolboxy.luomor.com/
+https://wayu.luomor.com/
+https://wp-theme.luomor.com/
+https://ich.luomor.com/
+https://biohub.luomor.com/
+https://tdwc.luomor.com/
+https://driver-f.luomor.com/
+https://worldcup2026.luomor.com/
+https://spring-festival.luomor.com/
+https://shell.luomor.com/
 ```
 
 ```shell

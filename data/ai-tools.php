@@ -2,7 +2,7 @@
 /**
  * Load curated navigation sites for the NavHub content seed command.
  *
- * Source: https://nav-web.luomor.com/ (public navigation data reviewed on 2026-12-24).
+ * Source: https://nav-web.luomor.com/ (public navigation data reviewed on 2026-12-30).
  * Titles, links, descriptions, categories and image URLs are preserved.
  *
  * @package NavHub
